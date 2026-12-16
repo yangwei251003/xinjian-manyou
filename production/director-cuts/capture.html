@@ -15,7 +15,22 @@ import { W, H, clamp, subtitles } from './drawing.mjs';
 const id = new URLSearchParams(location.search).get('id');
 const film = films.find(item => item.id === id);
 window.ready = (async () => {
-  if (!film) throw Error(`Unknown film ${id}`);
+  if (!film) {
+    if (new URLSearchParams(location.search).has('capture')) throw Error(`Unknown film ${id}`);
+    document.body.style.cssText='color:white;overflow:auto;padding:24px;font:18px/1.8 sans-serif';
+    document.documentElement.style.overflow='auto';
+    document.querySelector('#film').hidden=true;
+    document.querySelector('#film').style.display='none';
+    const label=document.createElement('h1');
+    label.textContent=id?'短片编号无效，请重新选择':'选择要预览的短片';
+    document.body.append(label);
+    for(const item of films){
+      const link=document.createElement('a');
+      link.textContent=item.title;link.href='?id='+encodeURIComponent(item.id);
+      link.style.cssText='color:#9dcfff;display:block';document.body.append(link);
+    }
+    return false;
+  }
   const { shots } = await import(`./shots/${id}.mjs`);
   for (const scene of film.shots) {
     if (typeof shots[scene.id] !== 'function') throw Error(`Missing shot ${id}/${scene.id}`);

@@ -54,7 +54,7 @@ def main():
  filmsjs=DEST/'src/films.js';code=filmsjs.read_text(encoding='utf-8')
  if 'class="film-connections"' not in code:code=code.replace('<p>${timeLabel(film.duration)} · 双语字幕 · 器乐配乐</p>','<p>${timeLabel(film.duration)} · 双语字幕 · 器乐配乐</p>\n      ${film.relatedLessons?.length?`<p class="film-connections">本片关联：${film.relatedLessons.map(l=>`<a href="#/story/${encodeURIComponent(l.id)}">${e(l.title)}</a>`).join(\' · \')}</p>`:\'\'}\n      ${film.collection?\'<p><a href="films.html">浏览全部 14 支短片 ↗</a></p>\':\'\'}')
  filmsjs.write_bytes(code.encode('utf-8'))
- install(ROOT/'films.html',DEST/'films.html');install(ROOT/'gallery.js',DEST/'src/gallery.js');install(ROOT/'tests/films.test.mjs',DEST/'tests/films.test.mjs')
+ install(ROOT/'films.template.html',DEST/'films.html');install(ROOT/'gallery.js',DEST/'src/gallery.js');install(ROOT/'tests/films.test.mjs',DEST/'tests/films.test.mjs')
  install(ROOT/'open-preview.mjs',DEST/'scripts/open-preview.mjs')
  (DEST/'START_WINDOWS.bat').write_bytes(b'@echo off\r\ncd /d "%~dp0"\r\nnode scripts\\open-preview.mjs\r\nif errorlevel 1 pause\r\n')
  package=read(DEST/'package.json');package.update({'version':'3.2.0','scripts':{'start':'node scripts/serve.mjs','dev':'node scripts/serve.mjs','validate':'node scripts/validate-content.mjs','test':'node --test tests/frontend.test.mjs tests/interactions.test.mjs tests/stroop.test.mjs tests/films.test.mjs'}});write(DEST/'package.json',package)

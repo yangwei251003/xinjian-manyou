@@ -1176,10 +1176,17 @@ window.ready = (async () => {
   episode = episodes.find(item => item.id === id);
   if (!episode) throw new Error('Unknown episode ' + id);
   musicAnalysis = await (await fetch('music-analysis.json')).json();
-  pictures = await Promise.all(Array.from({length: 6}, async (_, i) => {
-    const picture = new Image();picture.src = `assets/comics/${id}/${String(i + 1).padStart(2, '0')}.webp`;
-    await picture.decode();return picture;
+  const missing = [];
+  pictures = await Promise.all(Array.from({length:6},async (_,i)=>{
+    const name=`${id}/${String(i+1).padStart(2,'0')}.webp`;
+    for(const prefix of ['assets/comics/','../../assets/panels/']){
+      const image=new Image();
+      image.src=prefix+name;
+      try{await image.decode();return image;}catch{/* Try the source panels. */}
+    }
+    missing.push(name);
   }));
+  if(missing.length)throw new Error('分镜缺失或无法解码（assets/comics 或 ../../assets/panels）· '+missing.sort().join('、'));
   await Promise.all([document.fonts.load('500 44px FilmSans'), document.fonts.load('700 112px FilmSans'), document.fonts.load('400 120px Anton')]);
   compositor = await makeCompositor();
   window.episode = episode;

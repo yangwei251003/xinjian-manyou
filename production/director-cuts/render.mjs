@@ -96,7 +96,7 @@ async function renderFilm(film) {
   page.on('pageerror', error => errors.push(error.message));
   page.on('console', message => { if (message.text().startsWith('ENCODE ')) console.log(film.id,message.text()); });
   try {
-    await page.goto(`${base}/capture.html?id=${film.id}`);
+    await page.goto(`${base}/capture.html?capture=1&id=${film.id}`);
     await page.evaluate(() => window.ready);
     await page.evaluate(time => window.render(time,{noCaption:true}),film.poster);
     const poster = await page.locator('#film').screenshot();

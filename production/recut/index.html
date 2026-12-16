@@ -18,9 +18,10 @@
 <main>
   <h1>心间漫游 · 音乐重剪版</h1>
   <p id="status">正在加载画面、字体与音频……</p>
-  <button id="play" disabled>播放成片预览</button>
+  <button id="play" disabled>播放配乐预览</button>
   <div class="frame"><canvas id="film" width="1920" height="1080"></canvas></div>
-  <audio id="music" controls preload="metadata" src="assets/user-music.aac"></audio>
+  <input type="range" id="seek" aria-label="无声查帧" step=".01" min="0" value="0" style="width:100%" disabled>
+  <audio id="music"  controls preload="metadata" src="assets/user-music.aac"></audio>
 </main>
 <script src="renderer.js"></script>
 <script src="topic-scenes.js"></script>
@@ -34,9 +35,14 @@
   music.addEventListener('seeked',()=>window.render(music.currentTime));
   window.ready.then(info=>{
     document.querySelector('h1').textContent=window.episode.title;
-    document.querySelector('#status').textContent='42个独立镜头 · 原始AAC配乐 · 1920×1080 · 60fps';
-    document.querySelector('#play').disabled=false;
-    document.querySelector('#play').onclick=()=>music.paused?music.play():music.pause();
+    const seek=document.querySelector('#seek'),play=document.querySelector('#play'),label=document.querySelector('#status');
+    seek.hidden=document.body.classList.contains('capture');
+    seek.max=info.duration;seek.disabled=false;
+    seek.oninput=()=>{music.pause();window.render(Math.min(+seek.value,info.duration-.0001));};
+    music.onloadedmetadata=()=>{play.disabled=false;label.textContent='六张分镜与配乐已就绪，可播放或拖动查帧。';};
+    music.onerror=()=>{label.textContent='分镜已就绪。assets/user-music.aac 缺失或无法解码，请拖动进度条无声查帧。';play.disabled=true;};
+    play.onclick=()=>music.paused?music.play().catch(()=>{label.textContent='配乐播放失败，可拖动进度条无声查帧。';}):music.pause();
+    music.load();
   }).catch(error=>{document.querySelector('#status').textContent=error.message;console.error(error);});
 </script>
 </body>

@@ -28,7 +28,14 @@ async function open(id){
  const sources=document.createElement('ul');current.sources.forEach(s=>{const li=document.createElement('li'),a=text('a',s.title);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);sources.append(li);});document.querySelector('#transcript').replaceChildren(list,sources);
  history.replaceState(null,'','?id='+current.id);
 }
-start.onclick=()=>{video.src=`${mediaRoot}/${current.id}/film.mp4`;start.hidden=true;video.play().catch(()=>status.textContent='使用播放器上的播放键继续。');};
+start.onclick=()=>{video.src=`${mediaRoot}/${current.id}/film.mp4`;const source=video.src;
+ start.hidden=true;
+ video.play().catch(error=>{
+   if(video.src!==source||error.name==='AbortError')return;
+   if(error.name==='NotAllowedError'&&!video.error){status.textContent='浏览器限制自动播放，请使用播放器上的播放键。';return;}
+   status.textContent='影片缺失或格式无法播放。请核对本地成片，文字稿仍可阅读。';
+   start.hidden=false;
+ });};
 select.onchange=()=>open(select.value);video.onloadedmetadata=()=>status.textContent='已加载 · '+video.videoWidth+'×'+video.videoHeight+' · '+video.duration.toFixed(2)+'秒';video.onplaying=()=>status.textContent='正在播放';video.onpause=()=>{if(video.currentTime)status.textContent='已暂停';};video.ontimeupdate=caption;video.onseeked=caption;video.onerror=()=>{status.textContent='影片尚未准备好或加载失败，可稍后重试；文字稿仍可阅读。';start.hidden=false;};
 document.querySelector('#full').onclick=()=>video.requestFullscreen?.();
 open(new URLSearchParams(location.search).get('id')||'knowledge-curse');
