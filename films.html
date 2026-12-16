@@ -25,6 +25,22 @@
       <p id="film-loading" role="status">正在加载短片目录……</p>
     </div>
   </main>
-  <script type="module" src="src/film-gallery.js"></script>
+  <template id="load-fallback">
+    <section class="page-shell empty-state" role="alert">
+      <h2>短片目录暂时没能打开</h2>
+      <p>部分文件没有加载成功。请检查网络后重试，当前地址会保留。</p>
+      <button type="button" class="btn btn-primary">重新加载</button>
+    </section>
+  </template>
+  <script type="module">
+    import("./src/film-gallery.js").catch(() => {
+      const region = document.getElementById("film-list");
+      region.replaceChildren(document.getElementById("load-fallback").content.cloneNode(true));
+      region.setAttribute("aria-busy", "false");
+      const retry = region.querySelector("button");
+      retry.addEventListener("click", () => location.reload());
+      retry.focus();
+    });
+  </script>
 </body>
 </html>

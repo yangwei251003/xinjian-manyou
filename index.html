@@ -17,7 +17,23 @@
   <main id="main-content" tabindex="-1"><div class="loading-state"><span class="loading-dot"></span><p>正在翻开故事……</p></div></main>
   <footer id="site-footer"></footer>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script type="module" src="./src/app.js"></script>
+  <template id="load-fallback">
+    <section class="page-shell empty-state" role="alert">
+      <h2>展馆暂时没能打开</h2>
+      <p>部分文件没有加载成功。请检查网络后重试，当前地址会保留。</p>
+      <button type="button" class="btn btn-primary">重新加载</button>
+    </section>
+  </template>
+  <script type="module">
+    import("./src/app.js").catch(() => {
+      const region = document.getElementById("main-content");
+      region.replaceChildren(document.getElementById("load-fallback").content.cloneNode(true));
+      region.setAttribute("aria-busy", "false");
+      const retry = region.querySelector("button");
+      retry.addEventListener("click", () => location.reload());
+      retry.focus();
+    });
+  </script>
   <noscript><p class="noscript">这个交互展馆需要启用 JavaScript。项目内容也可直接阅读下载包内的 content/lessons.json。</p></noscript>
 </body>
 </html>
