@@ -22,6 +22,9 @@ jobs:
       - run: npm run check && npm test && npm run validate
       - name: Prepare static site
         run: |
+          python3 production/narrative/assemble-site.py --index-only
+          git diff --exit-code -- production/narrative/film-index.json
+          python3 scripts/preview-tools.py
           mkdir -p _site/assets
           cp index.html films.html edition.json .nojekyll LICENSE CONTENT-LICENSE.md _site/
           cp -R src content _site/

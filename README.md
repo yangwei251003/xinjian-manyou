@@ -86,3 +86,9 @@ node tests/browser-v3.mjs --base http://127.0.0.1:4173/ --playwright <Playwright
 - 漫画册页布局 · 2026-11-05。全站漫画预览缩小、整册连续展开、导览与短片排版联动、放大连续阅读。
 - 3.0 · 2026-11-05。逐课短片、四门新课、科学来源补强、搜索与窄屏入口修复、可编辑工作台。
 - 2.0 · 2026-11-01。24课、144格独立漫画、书籍人物与教学互动。
+
+## 演示与对照
+
+- [逐镜联络表](https://yangwei251003.github.io/xinjian-manyou/production/director-cuts/capture.html) 可跳转到源时间。采集命令仍用 `?capture=1&id=…`，不含预览界面。
+- [叙事重制版片目](https://yangwei251003.github.io/xinjian-manyou/production/narrative/films.html) 可下载分镜索引。运行 `python production/narrative/assemble-site.py --index-only` 只更新索引。完整组装另在输出目录记录渲染源版本，未校验媒体时该值为空。
+- [历史重剪版双语分镜](https://yangwei251003.github.io/xinjian-manyou/production/recut/watch.html) 在线只读讲稿。自行在本机导出对应 MP4 后，可切换讲稿或按时间码播放。旧版音乐和视频不随此入口发布。

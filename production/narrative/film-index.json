@@ -1,0 +1,162 @@
+{
+  "edition": "narrative-rebuild",
+  "episodeSha256": "abf744e02b7e245657c374459d79a899e90a930564bdeae7e15bf9c45c5ba589",
+  "renderSource": null,
+  "mediaVerified": false,
+  "films": [
+    {
+      "id": "attention-limits",
+      "title": "注意如何选择",
+      "lessons": [
+        "attention"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "memory-calibration",
+      "title": "回忆与信心",
+      "lessons": [
+        "memory",
+        "metacognition"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "learning-loop",
+      "title": "从看过到想起",
+      "lessons": [
+        "retrieval",
+        "habits",
+        "sleep"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "emotion-context",
+      "title": "信号、解释与资源",
+      "lessons": [
+        "emotions",
+        "stress",
+        "reappraisal"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "comparison-personality",
+      "title": "比较之前，补全画面",
+      "lessons": [
+        "comparison",
+        "personality"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "support-exploration",
+      "title": "支持与自主",
+      "lessons": [
+        "attachment",
+        "support",
+        "help-seeking"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "communication-gap",
+      "title": "从说明到共同理解",
+      "lessons": [
+        "attribution",
+        "knowledge-curse",
+        "listening"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "evidence-agreement",
+      "title": "赞同与检验",
+      "lessons": [
+        "conformity",
+        "confirmation-bias"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "framing-choice",
+      "title": "把措辞还原为完整信息",
+      "lessons": [
+        "framing"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "future-cost",
+      "title": "让选择面对未来",
+      "lessons": [
+        "sunk-cost"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "measurement-inference",
+      "title": "从观察到解释",
+      "lessons": [
+        "brain",
+        "test-validity"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "research-chain",
+      "title": "沿方法追问结论",
+      "lessons": [
+        "sampling",
+        "correlation",
+        "replication"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "clear-boundaries",
+      "title": "把限度说清楚",
+      "lessons": [
+        "boundaries"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    },
+    {
+      "id": "gratitude-both",
+      "title": "让完整的一天被看见",
+      "lessons": [
+        "gratitude"
+      ],
+      "seconds": 135.2,
+      "shots": 24,
+      "cues": 24
+    }
+  ]
+}

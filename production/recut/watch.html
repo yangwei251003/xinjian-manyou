@@ -3,40 +3,140 @@
 <title>心间漫游 · 音乐重剪版</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#080f1d;color:#f3f7ff;font-family:system-ui,"Microsoft YaHei",sans-serif}main{max-width:1280px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:20px}h1{font-size:24px;font-weight:600}p{color:#b0c1d8;line-height:1.8}select,button{font:inherit;background:#15304b;color:#fff;border:1px solid #547ea8;border-radius:8px;padding:12px}select{max-width:45vw}video{display:block;width:100%;aspect-ratio:16/9;background:#050a13;border-radius:12px}button{cursor:pointer;margin:12px 0}#live{font-size:19px;line-height:1.8;min-height:84px;padding:12px 0}#live span{display:block;color:#e3bf84;font-size:15px}details{border-top:1px solid #29415f;padding:18px 0}summary{cursor:pointer}ol{line-height:1.8;padding-left:30px}li{padding:10px 0;color:#b0c1d8}li strong{color:#f3f7ff;font-weight:500}a{color:#80bcff}#status{min-height:25px;font-size:14px}@media(max-width:600px){main{padding:16px}header{display:block}h1{font-size:20px}select{max-width:100%;width:100%}#live{font-size:18px}video{border-radius:5px}}
+[hidden]{display:none!important}
+#transcript li{border-left:3px solid transparent;padding-left:14px}
+#transcript li.active{background:#152d40;border-color:#e3bf84}
+#transcript button{color:#ffe0ac;padding:5px 12px;min-height:42px;font:600 16px monospace;margin:0 12px 4px 0}
+#transcript ol{padding-left:18px}#transcript small{display:block;color:#9bd5d0}
+#live{border-left:2px solid #e3bf84;padding-left:16px;margin:16px 0}
+#status{color:#ffdc91}button:focus-visible,summary:focus-visible{outline:3px solid #ffdc91}
 </style>
 <main>
 <header><h1 id="title">心间漫游 · 音乐重剪版</h1><select id="select" aria-label="选择知识短片"></select></header>
-<p>使用你提供的原始配乐 · 无口播 · 1080p / 60帧 · 约2分15秒</p>
-<video id="video" controls playsinline preload="none"></video>
-<button id="start">播放这支短片</button><button id="full">全屏观看</button>
+<p>历史重剪版 · 选择时间码查看双语分镜。只有本机导出成片后才能播放。</p>
+<label><input type="checkbox" id="read" checked> 仅讲稿</label><br><video hidden id="video" controls playsinline preload="none"></video>
+<button hidden id="start">播放这支短片</button><button hidden id="full">全屏观看</button>
 <p id="status" role="status"></p><div id="live" aria-live="off"></div>
-<details><summary>双语文字稿与研究出处</summary><div id="transcript"></div></details>
+<details open><summary>双语文字稿与研究出处</summary><div id="transcript"></div></details>
 </main>
 <script type="module">
-const episodes=await(await fetch('episodes.json')).json();
-const video=document.querySelector('#video'),select=document.querySelector('#select'),status=document.querySelector('#status'),start=document.querySelector('#start');
-let current;
-let mediaRoot="export";
-const text=(tag,value)=>{const el=document.createElement(tag);el.textContent=value;return el;};
-episodes.forEach(e=>{const option=text('option',e.displayTitle);option.value=e.id;select.append(option);});
-function caption(){const shot=current.shots.find(s=>video.currentTime>=s.start&&video.currentTime<s.end);document.querySelector('#live').replaceChildren(text('div',shot?.text||''),text('span',shot?.en||''));}
-async function open(id){
- current=episodes.find(e=>e.id===id)||episodes[0];video.pause();video.removeAttribute('src');video.load();select.value=current.id;
- const chosen=current;start.disabled=true;mediaRoot=(await fetch(`revised/${chosen.id}/technical.json`,{method:'HEAD'}).then(r=>r.ok).catch(()=>false))?'revised':'export';if(current!==chosen)return;start.disabled=false;video.poster=`${mediaRoot}/${chosen.id}/poster.webp`;
- document.querySelector('#title').textContent=current.title;document.title=current.title+' · 音乐重剪版';start.hidden=false;status.textContent='点击播放后才加载影片。';caption();
- const list=document.createElement('ol');current.shots.forEach(s=>{const item=document.createElement('li');const time=String(Math.floor(s.start/60)).padStart(2,'0')+':'+String(Math.floor(s.start%60)).padStart(2,'0');item.append(text('strong',time+'　'+s.text),text('div',s.en));list.append(item);});
- const sources=document.createElement('ul');current.sources.forEach(s=>{const li=document.createElement('li'),a=text('a',s.title);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);sources.append(li);});document.querySelector('#transcript').replaceChildren(list,sources);
- history.replaceState(null,'','?id='+current.id);
+const $ = id => document.getElementById(id);
+const video = $('video'), select = $('select'), status = $('status'), start = $('start'), read = $('read');
+const text = (tag, value) => { const el = document.createElement(tag); el.textContent = value; return el; };
+const clock = time => Math.floor(time / 60) + ':' + Math.floor(time % 60).toString().padStart(2,'0');
+let episodes = [], current, chosen, media, generation = 0;
+function layout() {
+  if (read.checked) video.pause();
+  video.hidden = read.checked;
+  $('full').hidden = read.checked || !media;
+  start.hidden = read.checked || !media || !video.paused;
 }
-start.onclick=()=>{video.src=`${mediaRoot}/${current.id}/film.mp4`;const source=video.src;
- start.hidden=true;
- video.play().catch(error=>{
-   if(video.src!==source||error.name==='AbortError')return;
-   if(error.name==='NotAllowedError'&&!video.error){status.textContent='浏览器限制自动播放，请使用播放器上的播放键。';return;}
-   status.textContent='影片缺失或格式无法播放。请核对本地成片，文字稿仍可阅读。';
-   start.hidden=false;
- });};
-select.onchange=()=>open(select.value);video.onloadedmetadata=()=>status.textContent='已加载 · '+video.videoWidth+'×'+video.videoHeight+' · '+video.duration.toFixed(2)+'秒';video.onplaying=()=>status.textContent='正在播放';video.onpause=()=>{if(video.currentTime)status.textContent='已暂停';};video.ontimeupdate=caption;video.onseeked=caption;video.onerror=()=>{status.textContent='影片尚未准备好或加载失败，可稍后重试；文字稿仍可阅读。';start.hidden=false;};
-document.querySelector('#full').onclick=()=>video.requestFullscreen?.();
-open(new URLSearchParams(location.search).get('id')||'knowledge-curse');
+function point(shot) {
+  if (!shot) return;
+  chosen = shot;
+  $('live').replaceChildren(text('div', shot.heading + ' · ' + clock(shot.start)), text('div',shot.text),text('span',shot.en));
+  document.querySelectorAll('#transcript ol li').forEach((li,i) => {
+    const active = current.shots[i] === shot;
+    li.classList.toggle('active', active);
+    li.querySelector('button').setAttribute('aria-pressed', String(active));
+  });
+}
+function playFrom(shot) {
+  point(shot);
+  if (read.checked || !media) {
+    status.textContent = '已定位分镜 ' + clock(shot.start) + (media ? ' · 仅讲稿' : ' · 未加载成片');
+    return;
+  }
+  const token = generation;
+  if (!video.hasAttribute('src')) video.src = media;
+  if (video.readyState) video.currentTime = shot.start;
+  else video.onloadedmetadata = () => {
+    if (token === generation) video.currentTime = shot.start;
+  };
+  video.play().catch(error => {
+    if (generation !== token || error.name === 'AbortError') return;
+    status.textContent = '未能播放，可重试或继续阅读讲稿。';
+    layout();
+  });
+}
+async function open(id) {
+  const token = ++generation;
+  video.pause();
+  video.onloadedmetadata = null;
+  video.removeAttribute('src');
+  video.load();
+  media = null;
+  current = episodes.find(e => e.id === id) || episodes[0];
+  select.value = current.id;
+  $('title').textContent = current.title;
+  document.title = current.title + ' · 音乐重剪版';
+  const list = document.createElement('ol');
+  for (const shot of current.shots) {
+    const li = document.createElement('li');
+    const button = text('button',clock(shot.start));
+    button.setAttribute('aria-label','定位到 ' + clock(shot.start) + ' ' + shot.heading);
+    button.onclick = () => {
+      playFrom(shot);
+      if (!read.checked) video.scrollIntoView({block:'nearest'});
+    };
+    li.append(button, text('strong',shot.text), text('div',shot.en),text('small',shot.heading));
+    list.append(li);
+  }
+  const sources = document.createElement('ul');
+  for (const ref of current.sources) {
+    const li = document.createElement('li'), link = text('a',ref.title);
+    link.href = ref.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    li.append(link); sources.append(li);
+  }
+  $('transcript').replaceChildren(list,sources);
+  point(current.shots[0]);
+  history.replaceState(null,'','?id=' + encodeURIComponent(current.id));
+  read.checked = true;
+  read.disabled = true;
+  layout();
+  status.textContent = '当前提供分镜与讲稿，可点时间码定位。';
+  if (current.scriptOnly) return;
+  for (const folder of ['revised','export']) {
+    const file = folder + '/' + current.id + '/film.mp4';
+    const result = await fetch(file, {method:'HEAD'}).catch(() => null);
+    if (token !== generation) return;
+    if (!result?.ok || result.headers.get('content-type')?.includes('text/html')) continue;
+    media = file;
+    read.disabled = false;
+    read.checked = false;
+    status.textContent = '本地成片可用，点击时间码从选定分镜播放。';
+    layout();
+    return;
+  }
+}
+read.onchange = () => {
+  layout();
+  status.textContent = read.checked ? '仅阅读讲稿，影片已暂停。' : '点击时间码或播放按钮续播。';
+};
+start.onclick = () => playFrom(chosen);
+$('full').onclick = () => video.requestFullscreen?.().catch(() => { status.textContent = '此设备未允许全屏。'; });
+video.ontimeupdate = () => {
+  if (!read.checked && video.readyState && !video.seeking) {
+    const shot = current.shots.find(s => video.currentTime >= s.start && video.currentTime < s.end);
+    if (shot && shot !== chosen) point(shot);
+  }
+};
+video.onplaying = () => { layout(); status.textContent = '正在播放'; };
+video.onpause = layout;
+video.onerror = () => {
+  if (!video.hasAttribute('src')) return;
+  read.checked = true;
+  layout();
+  status.textContent = '影片无法加载，已切回讲稿。';
+};
+async function boot() {
+  try {
+    episodes = await (await fetch('episodes.json')).json();
+    if (!episodes.length) throw Error();
+    episodes.forEach(e => { const option = text('option',e.displayTitle); option.value = e.id; select.append(option); });
+    select.onchange = () => open(select.value);
+    await open(new URLSearchParams(location.search).get('id') || 'knowledge-curse');
+  } catch { status.textContent = '无法读取分镜，请检查本地服务后刷新。'; }
+}
+boot();
 </script></html>

@@ -15,7 +15,19 @@ def install(source,target,binary=False):
   try:os.link(source,target);return
   except OSError:pass
  shutil.copy2(source,target)
+def film_index(films, source=None):
+ digest=hashlib.sha256((ROOT/'episodes.json').read_bytes()).hexdigest()
+ return {
+  'edition':'narrative-rebuild', 'episodeSha256':digest,
+  'renderSource':source, 'mediaVerified':bool(source),
+  'films':[dict(id=f['id'], title=f['title'], lessons=f['lessons'], seconds=f['duration'],
+                shots=len(f['shots']), cues=len(f['cues'])) for f in films]
+ }
+
 def main():
+ if '--index-only' in sys.argv:
+  write(ROOT/'film-index.json',film_index(read(ROOT/'episodes.json')))
+  return
  assert DEST.resolve().parent==ROOT.resolve()
  films=read(ROOT/'episodes.json');lessons={l['id']:l for l in read(ROOT/'lessons.json')}
  prepare='--prepare' in sys.argv
@@ -54,6 +66,7 @@ def main():
  filmsjs=DEST/'src/films.js';code=filmsjs.read_text(encoding='utf-8')
  if 'class="film-connections"' not in code:code=code.replace('<p>${timeLabel(film.duration)} · 双语字幕 · 器乐配乐</p>','<p>${timeLabel(film.duration)} · 双语字幕 · 器乐配乐</p>\n      ${film.relatedLessons?.length?`<p class="film-connections">本片关联：${film.relatedLessons.map(l=>`<a href="#/story/${encodeURIComponent(l.id)}">${e(l.title)}</a>`).join(\' · \')}</p>`:\'\'}\n      ${film.collection?\'<p><a href="films.html">浏览全部 14 支短片 ↗</a></p>\':\'\'}')
  filmsjs.write_bytes(code.encode('utf-8'))
+ write(DEST/'film-index.json',film_index(films,technical[0]['sourceHash'] if technical else None))
  install(ROOT/'films.template.html',DEST/'films.html');install(ROOT/'gallery.js',DEST/'src/gallery.js');install(ROOT/'tests/films.test.mjs',DEST/'tests/films.test.mjs')
  install(ROOT/'open-preview.mjs',DEST/'scripts/open-preview.mjs')
  (DEST/'START_WINDOWS.bat').write_bytes(b'@echo off\r\ncd /d "%~dp0"\r\nnode scripts\\open-preview.mjs\r\nif errorlevel 1 pause\r\n')

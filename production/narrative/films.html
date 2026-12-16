@@ -1,4 +1,42 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>短片制作目录</title>
-<main style="max-width:42rem;margin:12vh auto;padding:24px;font:18px/1.8 system-ui;color:#203c42">
-<h1>短片制作目录</h1><p>此处保存制作源。完整素材就绪后运行 assemble-site.py，生成的独立版本位于 website/films.html。</p>
-<p><a href="../../films.html">打开正式片单</a> · <a href="./index.html">预览分镜与时间轴</a></p></main></html>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>历史片单 · 心间漫游</title>
+<style>
+body{max-width:940px;margin:auto;padding:36px 6%;background:#f6f3ec;color:#193d40;font:16px/1.7 system-ui,sans-serif}
+a{color:#126359}h1{font-size:clamp(28px,5vw,44px);margin:16px 0}#version{overflow-wrap:anywhere;color:#625c51}
+input{box-sizing:border-box;width:100%;border:1px solid #8b9994;background:transparent;padding:12px;font:inherit;color:inherit}
+article{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;padding:18px 0;border-top:1px solid #c9cdc2}
+small{display:block;color:#526662;overflow-wrap:anywhere}article a{padding:10px 0}
+</style><main><a href="../../films.html">← 正式片单</a>
+<h1>叙事重制版 · 历史索引</h1>
+<p>按标题或课程编号查找旧版分镜。点进联络表可对照当前原创动画的同主题画面。两版时间轴独立。</p>
+<p id="version">正在读取源版本…</p><p><a href="film-index.json" download>下载本版索引 JSON</a></p>
+<input type="search" id="find" aria-label="查找历史片目" placeholder="搜索片名或课程编号">
+<p role="status" id="total"></p><div id="rows"></div></main>
+<script type="module">
+const pick = id => document.getElementById(id);
+try {
+  const data = await (await fetch('film-index.json')).json();
+  pick('version').textContent = data.edition + ' · 分镜 SHA-256 ' + data.episodeSha256 + ' · 未校验历史成片';
+  function list() {
+    const query = pick('find').value.trim().toLowerCase();
+    const films = data.films.filter(f => [f.id,f.title,...f.lessons].join(' ').toLowerCase().includes(query));
+    pick('total').textContent = films.length ? '共 ' + films.length + ' 支' : '无匹配项，请换个关键词';
+    pick('rows').replaceChildren(...films.map(f => {
+      const row = document.createElement('article');
+      const name = document.createElement('strong');
+      const info = document.createElement('small');
+      name.textContent = f.title;
+      info.textContent = f.seconds + ' 秒 · ' + f.shots + ' 镜 · ' + f.cues + ' 段字幕 · ' + f.lessons.join(' / ');
+      name.append(info);
+      const link = document.createElement('a');
+      link.textContent = '对照新版 ↗';
+      link.href = '../director-cuts/capture.html?id=' + encodeURIComponent(f.id);
+      row.append(name,link);
+      return row;
+    }));
+  }
+  pick('find').oninput = list;
+  list();
+} catch { pick('version').textContent = '索引未就绪，请重试或运行组装脚本的 --index-only 模式。'; }
+</script></html>

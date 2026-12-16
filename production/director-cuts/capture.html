@@ -1,12 +1,26 @@
 <!doctype html>
 <html lang="zh-CN">
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>心间漫游 · 动画工作样片</title>
 <style>
 @font-face{font-family:StudioSans;src:url('./assets/sans.woff2');font-weight:100 900;font-display:block}
 @font-face{font-family:StudioSerif;src:url('./assets/serif.woff2');font-weight:200 900;font-display:block}
 @font-face{font-family:StudioPlay;src:url('./assets/play.woff2');font-weight:400;font-display:block}
 html,body{margin:0;background:#151922;overflow:hidden}canvas{display:block}
+html.review, .review body{overflow:auto;color:#e7efeb;font:16px/1.65 system-ui,sans-serif}
+.review body{max-width:1200px;margin:auto;padding:16px}
+.review #film{width:100%;max-height:52vh;object-fit:contain;background:#10141c}
+.review a{color:#b5d4ff}
+.review h1{margin:10px 0;font-size:clamp(22px,3vw,32px)}
+#shots{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+#shots button{background:#252d3d;color:inherit;text-align:left;padding:10px;border:2px solid transparent;cursor:pointer;font:inherit}
+#shots button[aria-pressed=true]{border-color:#ffcc77;color:#ffdfad}
+#shots canvas{width:100%;margin-bottom:8px}
+#clock{width:100%;accent-color:#ffcc77;min-height:36px}
+#scene{display:block;min-height:48px}
+#shots small{display:block;color:#c8d7f2}
+.review :focus-visible{outline:3px solid white;outline-offset:2px}
+@media(max-width:520px){#shots{grid-template-columns:repeat(2,minmax(0,1fr))}#shots button{font-size:14px}}
 </style>
 <canvas id="film" width="1920" height="1080"></canvas>
 <script type="module">
@@ -51,6 +65,56 @@ window.ready = (async () => {
     return shot.id;
   };
   window.render(0);
+  const params = new URLSearchParams(location.search);
+  if (!params.has('capture')) {
+    document.documentElement.classList.add('review');
+    const h = document.createElement('h1');
+    h.textContent = film.title + ' · 镜头联络表';
+    const back = document.createElement('a');
+    back.textContent = '← 返回片单';
+    back.href = 'capture.html';
+    canvas.before(back, h);
+    canvas.setAttribute('aria-label', '当前时间对应的源画面');
+    const seek = document.createElement('input');
+    seek.id = 'clock';
+    seek.type = 'range';
+    seek.min = 0;
+    seek.max = film.duration - .001;
+    seek.step = 'any';
+    seek.setAttribute('aria-label', '预览时间');
+    const out = document.createElement('output');
+    out.id = 'scene';
+    const list = document.createElement('div');
+    list.id = 'shots';
+    canvas.after(seek, out, list);
+    const frame = s => Math.floor(s / 60) + ':' + (s % 60).toFixed(2).padStart(5, '0');
+    const cards = film.shots.map((shot, i) => {
+      const button = document.createElement('button');
+      const thumb = document.createElement('canvas');
+      thumb.width = 320; thumb.height = 180;
+      window.render(shot.start + shot.seconds / 2, {noCaption:true});
+      thumb.getContext('2d').drawImage(canvas, 0, 0, 320, 180);
+      const info = document.createElement('small');
+      info.textContent = '镜头 ' + (i+1) + ' · ' + frame(shot.start) + ' · ' + shot.seconds + ' 秒';
+      button.append(thumb, info, shot.subtitles[0]?.[1] || shot.id);
+      button.onclick = () => {
+        selectTime(shot.start);
+        history.replaceState(null, '', '?id=' + encodeURIComponent(id) + '&t=' + shot.start);
+        h.scrollIntoView();
+      };
+      list.append(button);
+      return button;
+    });
+    function selectTime(t) {
+      seek.value = Number.isFinite(t) ? t : 0;
+      const time = +seek.value;
+      const active = window.render(time);
+      cards.forEach((card,i) => card.setAttribute('aria-pressed', String(film.shots[i].id === active)));
+      out.textContent = frame(time) + ' / ' + frame(film.duration) + '　' + active;
+    }
+    seek.oninput = () => selectTime(+seek.value);
+    selectTime(Number(params.get('t')));
+  }
   return true;
 })();
 </script>
