@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "心跳很快，就是害怕吗？",
+    "text": "心跳很快，就是害怕吗？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "weather-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "同样的心跳，为什么感觉会不同？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "weather-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "演讲前，他站在幕布后。",
+    "text": "我心跳这么快，今天的演讲一定会失败！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "weather-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "跑步、期待、紧张，都可能让它加速。",
+    "text": "跑步、期待、紧张，都可能让它加速。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "weather-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "情境",
+    "text": "情绪研究有不同理论与证据。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "weather-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "情境",
+    "text": "身体、情境和解释，都是重要线索。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "weather-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "相似身体感受，出现在不同场景。",
+    "text": "刚才跑完步，我也心跳快；拆礼物时也会。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "weather-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "目标",
+    "text": "一张表情，装不下一个人的全部体验。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "weather-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "目标",
+    "text": "先看身体传来的信号。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "weather-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "身体信号，需要放回情境理解。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "weather-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "解释",
+    "text": "再看刚才发生什么、你在意什么。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "weather-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "目标与解释，也会参与感受。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "weather-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "感受",
+    "text": "给感受一个暂时的名字，而非定论。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "weather-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "把身体、处境和想法放在一起。",
+    "text": "你现在除了心跳，还在担心什么、期待什么？",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "weather-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "感受",
+    "text": "天气图，是解释复杂体验的比喻。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "weather-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "一个信号，可以有不止一种可能。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "weather-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "实验比较的是具体条件下的反应。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "weather-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "不能把身体变化当成唯一答案。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "weather-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "同一种身体反应，不只对应一种情绪。",
+    "text": "同一种身体反应，不只对应一种情绪。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "weather-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "身体信号",
+    "text": "同一种情绪，也不必有完全相同表情。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "weather-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "两种感受可以同时存在。",
+    "text": "我怕忘词，也想让大家看到我们的作品。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "weather-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "先辨认：我注意到了什么？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "weather-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "情境",
+    "text": "这不允许我们猜测任何人的诊断。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "weather-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "再问：我怎样理解眼前的事？",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "weather-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "可以说「我紧张，也有点期待」。",
+    "text": "可以说「我紧张，也有点期待」。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "weather-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "情绪理解可以带来具体行动。",
+    "text": "那就带上提示卡，先把第一句话练一遍。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "weather-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "比赛前的紧张，也可以带着期待。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "weather-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "解释",
+    "text": "再问，下一步需要准备、休息还是支持？",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "weather-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "给感受找一个更具体的名字。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "weather-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "解释需要和事实相互核对。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "weather-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "感受",
+    "text": "明显身体异常，需要合适的医疗帮助。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "weather-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "不从一个信号给人贴标签。",
+    "text": "我还是有点紧张，但不用先把紧张消灭才能开始。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "weather-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "再决定，是准备、休息，还是求助。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "weather-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "情绪研究中仍有不同理论与讨论。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "weather-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "一次感受，不能给自己下诊断。",
+    "text": "一次感受，不能给自己下诊断。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "weather-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "不必立刻把每一种感受都消除。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "weather-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "身体信号",
+    "text": "情绪不必马上被分成好与坏。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "weather-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "此刻，你最需要的是什么？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "weather-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "多一点描述，少一点急着定性。",
+    "text": "多一点描述，少一点急着定性。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "weather-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "身体、情境与目标，可以一起看。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "weather-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "给心里的天气，留一扇能打开的窗。",
+    "text": "给心里的天气，留一扇能打开的窗。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "weather-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让感受成为线索，而非判决。",
+    "text": "让感受成为线索，而非判决。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "weather-outro"
+  }
+]

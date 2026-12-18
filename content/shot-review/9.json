@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "他很安静，为什么也能站上台？",
+    "text": "他很安静，为什么也能站上台？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "sliders-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "一个标签，装得下完整的你吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "sliders-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "一次印象变成了分工依据。",
+    "text": "阿澈平时话少，让他负责幕后好了？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "sliders-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "一个标签，装不下所有情境。",
+    "text": "一个标签，装不下所有情境。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "sliders-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "情境",
+    "text": "人格研究描述相对稳定的行为倾向。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "sliders-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "情境",
+    "text": "也关注人与情境的共同作用。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "sliders-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "兴趣和熟悉程度也影响表现。",
+    "text": "可机器人这部分，我很想讲给大家听。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "sliders-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "行为",
+    "text": "倾向，可以帮助理解差异。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "sliders-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "行为",
+    "text": "同一个人，有时想聊，有时想独处。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "sliders-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "倾向是维度，具体表现还看情境。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "sliders-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "维度",
+    "text": "目标、熟悉程度和支持，会改变表现。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "sliders-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "一次行为，只是一条观察。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "sliders-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "持续观察",
+    "text": "用连续刻度，比硬分两类更贴近特质。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "sliders-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "用新的观察补充旧印象。",
+    "text": "先试讲一小段，再一起决定分工吧。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "sliders-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "持续观察",
+    "text": "刻度图是示意，没有你的测量分数。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "sliders-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "多次、多个场合，才能看到更完整的信息。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "sliders-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "研究需要可靠测量与样本证据。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "sliders-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "图中位置只是维度示意，没有个人测验结果。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "sliders-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "安静，不自动等于缺少社交能力。",
+    "text": "安静，不自动等于缺少社交能力。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "sliders-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "倾向",
+    "text": "活跃，也不等于永远喜欢热闹。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "sliders-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "特质更像连续刻度，不是身份盒子。",
+    "text": "原来人不是“安静”和“热闹”两个抽屉。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "sliders-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "他在什么条件下表现不同？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "sliders-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "情境",
+    "text": "一次短测，不能决定未来的专业与人生。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "sliders-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "倾向与情境，都不能被省略。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "sliders-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "描述自己时，加上「在什么情况下」。",
+    "text": "描述自己时，加上「在什么情况下」。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "sliders-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "倾向与具体情境可以同时成立。",
+    "text": "我还是不爱大聚会，但讲熟悉的东西会自在些。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "sliders-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "安静的一天，不代表永远不擅长表达。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "sliders-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "维度",
+    "text": "也看看过去一段时间的持续倾向。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "sliders-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "记录具体行为，少下笼统结论。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "sliders-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "用新观察更新最初的看法。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "sliders-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "持续观察",
+    "text": "真正的测量，需要合适证据与用途。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "sliders-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "标签不能替人决定能做什么。",
+    "text": "那就让你讲机器人，也给每个人留试一试的机会。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "sliders-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把这个方法也用来理解朋友。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "sliders-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "人格描述不能替代专业评估。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "sliders-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "一次测验，也不能决定未来。",
+    "text": "一次测验，也不能决定未来。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "sliders-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "你可以有倾向，也可以学习新做法。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "sliders-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "倾向",
+    "text": "你可以有倾向，也可以有新的尝试。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "sliders-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "如果不使用标签，你会怎样描述自己？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "sliders-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "理解自己，让选择更具体。",
+    "text": "理解自己，让选择更具体。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "sliders-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "观察，比快速归类多走一步。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "sliders-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "把标签松开一点，给变化留位置。",
+    "text": "把标签松开一点，给变化留位置。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "sliders-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让人，超过一个词。",
+    "text": "让人，超过一个词。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "sliders-outro"
+  }
+]

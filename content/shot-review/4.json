@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "书包不重，为什么还是觉得累？",
+    "text": "书包不重，为什么还是觉得累？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "load-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "压在身上的，往往不只是一件事。",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "load-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "几个任务同时赶来。",
+    "text": "怎么每件事都说“今天必须完成”？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "load-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "负荷里，可能装着好几种要求。",
+    "text": "负荷里，可能装着好几种要求。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "load-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "时间",
+    "text": "压力资料关注身心反应与应对资源。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "load-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "时间",
+    "text": "考试、冲突、变化，都可能成为来源。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "load-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "身体反应需要结合处境理解。",
+    "text": "你的心跳很快，是不是身体在提醒：负荷太多了？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "load-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "资源",
+    "text": "同一件事，在不同处境下感受不同。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "load-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "资源",
+    "text": "当要求超过眼前可用资源，负担变大。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "load-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "要求与可用资源，可能发生冲突。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "load-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "反应",
+    "text": "心跳、肌肉和注意，也可能变化。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "load-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "先拆开任务、时间和支持。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "load-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "分工",
+    "text": "把「一切都很糟」拆成具体任务。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "load-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "仅责怪情绪，解决不了任务冲突。",
+    "text": "我一直告诉自己别紧张，可事情一点没变少。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "load-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "分工",
+    "text": "哪些能调整，哪些需要别人参与？",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "load-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "反应提醒我们检查当前负荷。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "load-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "研究需要说清怎样定义和测量压力。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "load-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "同一个任务，对不同人可能不一样。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "load-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "不是所有压力，都靠改变想法解决。",
+    "text": "不是所有压力，都靠改变想法解决。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "load-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "任务",
+    "text": "睡眠、条件与现实帮助，同样重要。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "load-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "让实际资源加入应对。",
+    "text": "我们把能推迟、能分工、需要求助的分开。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "load-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "哪些能减少，哪些需要协商？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "load-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "时间",
+    "text": "身体不适，也不能一概归因于心理。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "load-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "改变任务，也可以增加资源。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "load-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "列出能推迟、能分工和需要求助的事。",
+    "text": "列出能推迟、能分工和需要求助的事。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "load-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "表达具体困难，而不是独自硬扛。",
+    "text": "我去找老师说明排练和作业撞在一起了。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "load-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "作业、比赛与生活，可以一起排优先级。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "load-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "反应",
+    "text": "把「我撑不住」变成一个具体请求。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "load-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "先选择一个现在能完成的小步骤。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "load-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "把需要的帮助说具体。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "load-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "分工",
+    "text": "持续明显的困扰，寻找可靠支持。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "load-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "压力不必瞬间归零。",
+    "text": "还有点紧张，但我知道先做哪一件，也知道能找谁。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "load-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "支持也可以是时间、分工与陪伴。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "load-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "一次体验不能判断全部心理状态。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "load-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "持续影响生活时，需要更多支持。",
+    "text": "持续影响生活时，需要更多支持。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "load-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "不必把所有负荷都独自扛住。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "load-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "任务",
+    "text": "感到沉重，不代表你不够努力。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "load-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你现在最缺的是哪一种资源？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "load-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "休息与求助，也能成为行动。",
+    "text": "休息与求助，也能成为行动。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "load-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "负荷与支持，要放在一起看。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "load-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "肩膀之外，还可以有支点。",
+    "text": "肩膀之外，还可以有支点。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "load-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让下一步，小到能够开始。",
+    "text": "让下一步，小到能够开始。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "load-outro"
+  }
+]

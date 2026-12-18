@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "九成能得到，和一成得不到，你选谁？",
+    "text": "九成能得到，和一成得不到，你选谁？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "matrix-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "同一组结果，换句话会不同吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "matrix-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "第一块说明强调得到。",
+    "text": "这边有九成机会拿到贴纸，听起来很棒！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "matrix-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "先别急，两句话可能指向同一比例。",
+    "text": "先别急，两句话可能指向同一比例。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "matrix-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "得到90",
+    "text": "1988 年，研究者考察属性框架。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "matrix-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "得到90",
+    "text": "互补表达，可能改变评价的注意点。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "matrix-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "另一块说明强调失去。",
+    "text": "那边说一成机会拿不到，我突然不想试了。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "matrix-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "未得到10",
+    "text": "它与风险选项框架，是不同问题。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "matrix-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "未得到10",
+    "text": "这里有一百个教学圆点。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "matrix-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "得到90个，也意味着10个未得到。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "matrix-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "同一分母",
+    "text": "九十个得到，十个得不到。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "matrix-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "两种描述，需要放回同一个分母。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "matrix-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "描述",
+    "text": "换措辞，圆点总数保持不变。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "matrix-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "把分母和结果补完整。",
+    "text": "先等等：同样条件下，九成有、一成没有，不是同一回事吗？",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "matrix-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "描述",
+    "text": "先检查分母、规则、成本是否相同。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "matrix-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "措辞突出了不同的一面。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "matrix-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "属性框架与风险选择框架要分开。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "matrix-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "不能把所有表述效应当成同一机制。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "matrix-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "等等，感觉变了，数量未必变了。",
+    "text": "等等，感觉变了，数量未必变了。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "matrix-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "同一结果",
+    "text": "但条件不同，两种说法就未必等价。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "matrix-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "相框是描述方式的隐喻。",
+    "text": "像给同一幅画，换了一个更显眼的相框。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "matrix-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "先算清楚：这是谁的90%？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "matrix-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "得到90",
+    "text": "一次选择，也不能给理性程度打分。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "matrix-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "条件、分母与结果，都不能省略。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "matrix-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "看见广告，先把话翻成同一结果。",
+    "text": "看见广告，先把话翻成同一结果。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "matrix-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "真实选择还要检查其他条件。",
+    "text": "还要问参加规则、是否收费，不能只盯着亮灯。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "matrix-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "看到宣传语时，补回另一种说法。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "matrix-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "同一分母",
+    "text": "同时写出得到什么、失去什么。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "matrix-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "把两种描述并排放在纸上。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "matrix-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "再检查有没有遗漏条件。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "matrix-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "描述",
+    "text": "有数字时，问清它属于哪一组人。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "matrix-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "此页是解释示例，不是能力测试。",
+    "text": "先统一条件再选；换说法不一定等于换结果。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "matrix-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "换到购物或比赛，也用同一把尺。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "matrix-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "框架效应并非在所有任务中都一样。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "matrix-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "数字相同，也要检查情境是否相同。",
+    "text": "数字相同，也要检查情境是否相同。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "matrix-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "给自己一点重新表述的时间。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "matrix-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "同一结果",
+    "text": "措辞会照亮一面，你可以再转过来看。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "matrix-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你会怎样把这句话说完整？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "matrix-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "多一个翻译步骤，就多一份比较依据。",
+    "text": "多一个翻译步骤，就多一份比较依据。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "matrix-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "同一结果，可以从两面一起看。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "matrix-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "让选择，站在同一把尺上。",
+    "text": "让选择，站在同一把尺上。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "matrix-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让措辞，回到完整的信息里。",
+    "text": "让措辞，回到完整的信息里。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "matrix-outro"
+  }
+]

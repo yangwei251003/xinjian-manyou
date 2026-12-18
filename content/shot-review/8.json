@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "手机明明放下了，为什么又拿起来？",
+    "text": "手机明明放下了，为什么又拿起来？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "path-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "开始为什么常比做下去更难？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "path-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "熟悉的位置，引出熟悉动作。",
+    "text": "我只是想查个词，怎么又点进小游戏了？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "path-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "熟悉的情境，会提醒熟悉的动作。",
+    "text": "熟悉的情境，会提醒熟悉的动作。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "path-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "小动作",
+    "text": "2010 年，研究者追踪日常习惯形成。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "path-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "小动作",
+    "text": "人们在稳定情境里重复自选行为。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "path-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "观察线索，不先评价人。",
+    "text": "先看看：每次开始前，桌上都是什么样？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "path-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "稳定情境",
+    "text": "自动性的变化，并不是人人同速。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "path-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "稳定情境",
+    "text": "把提示线索，和下一步放在一起看。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "path-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "稳定情境，可以提供动作线索。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "path-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "重复",
+    "text": "桌面上最顺手的东西，更容易被拿起。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "path-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "准备成本，也会影响能否启动。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "path-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "准备成本",
+    "text": "反复走过的路径，逐渐更熟悉。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "path-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "小路只是自动性隐喻。",
+    "text": "这条“顺手小路”走多了，就容易又走过去。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "path-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "准备成本",
+    "text": "这条路，是情境与行为的教学比喻。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "path-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "重复与环境，一起影响行为。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "path-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "习惯形成的时间存在很大差异。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "path-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "没有一个适用于所有人的神奇天数。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "path-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "没有一个天数，能保证人人养成习惯。",
+    "text": "没有一个天数，能保证人人养成习惯。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "path-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "线索",
+    "text": "一次没做，也不必变成全盘否定。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "path-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "提高旧动作门槛，降低新动作门槛。",
+    "text": "我把平板放到客厅，桌上只留第一题和笔。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "path-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "先找：动作通常在什么之后发生？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "path-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "小动作",
+    "text": "复杂行为困难，还可能需要更多支持。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "path-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "把线索、动作与便利程度拆开。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "path-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "把书翻到下一页，减少开始前的准备。",
+    "text": "把书翻到下一页，减少开始前的准备。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "path-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "小动作重复，不设神奇期限。",
+    "text": "坐下后先做两分钟；忘了一次，明天还可以继续。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "path-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "把书放到桌上，比只说“要自律”具体。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "path-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "重复",
+    "text": "先试两分钟，再记录哪些安排有帮助。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "path-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "先安排一个容易开始的小动作。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "path-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "观察它在什么情境更容易发生。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "path-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "准备成本",
+    "text": "允许调整环境，也允许休息。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "path-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "环境和支持也是改变的一部分。",
+    "text": "我们记录哪些布置有帮助，不给自己贴“没毅力”的标签。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "path-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把方法用在另一项日常安排。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "path-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "一次中断，不代表所有学习都清零。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "path-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "不能把困难简单归因于懒惰。",
+    "text": "不能把困难简单归因于懒惰。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "path-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "让环境也参与帮助你开始。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "path-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "线索",
+    "text": "少一句「我没毅力」，多看一个线索。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "path-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你能先减少哪一步准备？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "path-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "让有用的小动作，更容易发生。",
+    "text": "让有用的小动作，更容易发生。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "path-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "线索与行动之间，可以铺一段短路。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "path-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "下一次开始，可以离你近一点。",
+    "text": "下一次开始，可以离你近一点。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "path-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "把开始，做得容易一点。",
+    "text": "把开始，做得容易一点。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "path-outro"
+  }
+]

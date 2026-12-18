@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "说了「这次不行」，就不是好朋友？",
+    "text": "说了「这次不行」，就不是好朋友？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "door-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "想帮忙，也可以说自己做不到吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "door-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "临时请求压到小满面前。",
+    "text": "我没做完，你能今晚把整张海报帮我画了吗？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "door-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "勉强答应，有时让合作更难。",
+    "text": "勉强答应，有时让合作更难。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "door-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "能做",
+    "text": "坚定表达资料关注清楚而尊重的沟通。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "door-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "能做",
+    "text": "自己的需要，与对方的需要都能被看见。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "door-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "看见关系，也看见现实限度。",
+    "text": "我想帮你，可我今晚也做不完自己的事了。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "door-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "做不到",
+    "text": "表达效果，还受关系与权力影响。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "door-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "做不到",
+    "text": "先说眼前具体的请求。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "door-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "先识别需要，也识别现实限度。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "door-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "尊重",
+    "text": "再说明自己能做与不能做的部分。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "door-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "说清能做什么，比笼统答应具体。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "door-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "安排",
+    "text": "如果愿意，再提出一个可行安排。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "door-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "边界不等于惩罚对方。",
+    "text": "“全部答应”和“完全不管”，中间也有选择。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "door-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "安排",
+    "text": "这道门表示可协商的限度。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "door-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "做不到的部分，也值得诚实表达。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "door-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "这里提供练习，不保证所有关系都顺利。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "door-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "安全、尊重与现实条件要一起考虑。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "door-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但一句台词，不能解决所有关系问题。",
+    "text": "但一句台词，不能解决所有关系问题。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "door-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "观察",
+    "text": "有威胁或控制时，安全与支持优先。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "door-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "说清不能做什么，以及能做什么。",
+    "text": "整张我接不了；我能花十分钟，帮你一起定构图。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "door-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "哪些可以协商，哪些不能承担？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "door-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "能做",
+    "text": "也不能用「边界」替代对他人的诊断。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "door-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "给双方一个可行的下一步。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "door-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "「我今晚要准备报告，不能全替你做」。",
+    "text": "「我今晚要准备报告，不能全替你做」。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "door-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "合作不需要一个人扛下所有。",
+    "text": "好，我自己继续；赶不完的部分，明天向老师说明。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "door-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "小组合作时，先说明时间与分工。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "door-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "尊重",
+    "text": "「我能看十分钟，明天你再自己修改」。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "door-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "把承诺落到具体行动。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "door-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "再核对彼此是否理解一致。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "door-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "安排",
+    "text": "清楚之后，也允许对方提出新安排。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "door-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "有威胁或强迫时，应找可靠成人帮助。",
+    "text": "我们还是朋友，也可以对任务说不。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "door-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "换到朋友邀约，也试着清楚表达。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "door-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "边界不等于可以伤害或控制别人。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "door-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "也不是要求你把所有人推远。",
+    "text": "也不是要求你把所有人推远。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "door-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "合作，可以建立在诚实的限度上。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "door-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "观察",
+    "text": "你不必用疲惫，证明自己重视关系。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "door-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你想把哪一句含糊的话说清楚？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "door-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "真实的合作，需要看见真实的资源。",
+    "text": "真实的合作，需要看见真实的资源。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "door-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "需要、限度与协商，可以并排存在。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "door-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "把能做的一步，说得清楚一点。",
+    "text": "把能做的一步，说得清楚一点。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "door-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让关系，知道你站在哪里。",
+    "text": "让关系，知道你站在哪里。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "door-outro"
+  }
+]

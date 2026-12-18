@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "大家都举手，你还会选不同答案吗？",
+    "text": "大家都举手，你还会选不同答案吗？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "crowd-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "如果大家都说另一边对，你会改吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "crowd-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "别人的答案先进入了耳朵。",
+    "text": "我觉得右边长一些……怎么大家都选左边？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "crowd-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "答案之外，还有被接纳的需要。",
+    "text": "答案之外，还有被接纳的需要。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "crowd-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "他人的答案",
+    "text": "1950 年代，Asch开展线段判断研究。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "crowd-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "他人的答案",
+    "text": "实验把简单判断，放进群体情境。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "crowd-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "同意有时来自信息，有时来自怕不同。",
+    "text": "你刚才想说什么？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "crowd-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "信息",
+    "text": "多数人的回答，可能影响个人选择。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "crowd-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "信息",
+    "text": "有时，我们把别人当作信息来源。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "crowd-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "群体答案，可能与眼前观察冲突。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "crowd-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "合群压力",
+    "text": "有时，我们担心自己显得不合群。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "crowd-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "信息与合群动机，都可能影响判断。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "crowd-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "理由",
+    "text": "两种影响，可以在同一场景出现。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "crowd-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "把两种担心分开看。",
+    "text": "我怕说错，也怕只有我跟大家不一样。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "crowd-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "理由",
+    "text": "线段图是教学示意，不收集你的实验结果。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "crowd-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "再看一次，也再听一次理由。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "crowd-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "经典实验采用了具体线段判断任务。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "crowd-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "这里是教学示意，没有复现原始数据。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "crowd-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但人数多，不会让线段自动变长。",
+    "text": "但人数多，不会让线段自动变长。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "crowd-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "自己的判断",
+    "text": "反对多数，也不自动说明更正确。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "crowd-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "为独立观察留一点空间。",
+    "text": "先各自写下判断，再一起拿尺子量。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "crowd-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "对方知道了什么，还是只是人数更多？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "crowd-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "他人的答案",
+    "text": "任务、关系、文化与权力都会影响选择。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "crowd-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "独立判断与交换证据，可以先后进行。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "crowd-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "讨论之前，先各自写下判断与理由。",
+    "text": "讨论之前，先各自写下判断与理由。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "crowd-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "群体可能对，也可能一起错。",
+    "text": "量完发现右边更长。刚才人数多，不是新的测量证据。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "crowd-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "小组讨论前，先各自写下理由。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "crowd-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "合群压力",
+    "text": "随后比证据，也给异议一个解释机会。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "crowd-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "再比较证据，而非只数赞同人数。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "crowd-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "保留疑问，也让别人有解释机会。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "crowd-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "理由",
+    "text": "保护表达空间，还需要具体的安排。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "crowd-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "目标是检查证据，不是故意唱反调。",
+    "text": "下次也给不同答案的人时间说明理由。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "crowd-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "换一道题，仍检查判断依据。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "crowd-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "群体影响取决于任务与情境。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "crowd-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "多数不一定错，少数也不自动对。",
+    "text": "多数不一定错，少数也不自动对。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "crowd-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "有依据的改主意，并不丢脸。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "crowd-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "自己的判断",
+    "text": "你可以听别人，也保留自己的核对。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "crowd-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你会怎样提出一个不同意见？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "crowd-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "群体的力量，也可以用来容纳不同。",
+    "text": "群体的力量，也可以用来容纳不同。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "crowd-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "独立观察与共同讨论，可以并存。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "crowd-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "给不同的理由，留一个座位。",
+    "text": "给不同的理由，留一个座位。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "crowd-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让理由，比人数多说一句话。",
+    "text": "让理由，比人数多说一句话。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "crowd-outro"
+  }
+]

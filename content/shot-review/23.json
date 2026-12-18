@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "一篇研究说「神奇有效」，你信吗？",
+    "text": "一篇研究说「神奇有效」，你信吗？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "papers-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "一个漂亮结果，能经得起再问一次吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "papers-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "一次好结果引出很大的结论。",
+    "text": "我用了这支笔，谜题全答对了！它一定有魔力。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "papers-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "发现是起点，检验还要继续。",
+    "text": "发现是起点，检验还要继续。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "papers-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "材料",
+    "text": "2015 年，一个合作项目复现心理学研究。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "papers-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "材料",
+    "text": "它考察一批特定发表研究的可重复性。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "papers-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "先列出其他可能解释。",
+    "text": "这次题目更简单吗？你是不是刚好练过类似的？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "papers-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "公开记录",
+    "text": "结果提醒人们关注方法与证据累积。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "papers-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "公开记录",
+    "text": "先问怎样做、研究了谁、怎样分析。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "papers-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "把问题、方法和材料说清楚。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "papers-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "条件",
+    "text": "保留过程，别人才能比较和重做。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "papers-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "再研究，也保留不同结果。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "papers-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "比较",
+    "text": "把新旧结果，连同条件放在一起看。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "papers-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "先定方法，减少事后挑选。",
+    "text": "再试前先约好题目怎么配、怎么记录，不只留下成功那次。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "papers-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "比较",
+    "text": "桥梁是重复检验的教学比喻。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "papers-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "相近与不一致，都有值得追问的条件。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "papers-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "解释时要结合设计质量和更多研究。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "papers-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "一次成功或失败，都不是最终判决。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "papers-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "没有复现，不自动说明原研究造假。",
+    "text": "没有复现，不自动说明原研究造假。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "papers-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "方法",
+    "text": "成功复现，也不保证所有情境都成立。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "papers-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "证据累积的隐喻。",
+    "text": "像搭桥：一块砖站住了，还要看其他砖和地基。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "papers-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "哪些条件相同，哪些已经改变？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "papers-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "材料",
+    "text": "差异可能要求修改解释与适用范围。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "papers-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "透明记录，让比较有依据。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "papers-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "读到单篇研究，再找后续与综合证据。",
+    "text": "读到单篇研究，再找后续与综合证据。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "papers-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "未重复出来，不等于马上抓到骗局。",
+    "text": "下一次结果不同，先检查方法和条件，也报告出来。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "papers-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "读到惊人结论，看看是否有后续研究。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "papers-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "条件",
+    "text": "留意预注册、透明材料和公开方法。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "papers-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "关注方法，而不只记住标题。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "papers-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "也留意不支持原结论的证据。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "papers-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "比较",
+    "text": "也检查研究者怎样说明不确定性。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "papers-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "重复支持也不代表所有情境都成立。",
+    "text": "幸运笔可以留着喜欢，但“有魔力”要交给证据判断。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "papers-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把疑问带到另一篇研究里。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "papers-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "重复并不意味着所有细节完全相同。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "papers-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "证据累积，也可能改变原来的理解。",
+    "text": "证据累积，也可能改变原来的理解。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "papers-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "改进结论，是知识继续前进的方式。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "papers-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "方法",
+    "text": "可靠，不是永远不变。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "papers-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "什么信息，能帮助别人再试一次？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "papers-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "而是允许新的证据改变我们的理解。",
+    "text": "而是允许新的证据改变我们的理解。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "papers-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "公开、比较与修正，构成一段共同工作。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "papers-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "让好奇心，也经得起追问。",
+    "text": "让好奇心，也经得起追问。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "papers-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让好奇，有一条可以重走的路。",
+    "text": "让好奇，有一条可以重走的路。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "papers-outro"
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "脑区亮了，就能看穿你在想什么？",
+    "text": "脑区亮了，就能看穿你在想什么？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "brain-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "一个亮点，能解释一个完整的人吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "brain-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "一张夸张海报引起好奇。",
+    "text": "只要按这个按钮，就能变数学高手？也太方便了吧！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "brain-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "一张彩图，可能比结论更抢眼。",
+    "text": "一张彩图，可能比结论更抢眼。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "brain-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "网络",
+    "text": "2006 年，Poldrack讨论反向推断。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "brain-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "网络",
+    "text": "观察活动，再推测心理过程，需要条件。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "brain-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "同一任务包含多种过程。",
+    "text": "可我们做题时，还得看、记、理解题目呀。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "brain-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "任务",
+    "text": "同一区域，可能参与多种任务。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "brain-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "任务",
+    "text": "想想乐队，不同声部一起工作。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "brain-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "一个任务通常包含多个过程。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "brain-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "比较",
+    "text": "某个声部响起，不只对应一首曲子。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "brain-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "参与的区域，也会彼此协同。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "brain-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "解释",
+    "text": "任务、比较条件和模式，都提供信息。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "brain-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "协作网络比单一开关更贴近一些过程。",
+    "text": "像乐队：不是只有鼓手在工作。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "brain-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "解释",
+    "text": "连线只是功能关系的教学示意。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "brain-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "换一种任务，参与方式可能变化。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "brain-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "解释成像，需要比较不同条件。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "brain-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "图上的亮，不等于某种能力被独占。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "brain-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "所以「亮了」不是读心的充分证据。",
+    "text": "所以「亮了」不是读心的充分证据。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "brain-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "区域",
+    "text": "这也不表示脑成像没有价值。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "brain-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "同一部件可参与不同任务。",
+    "text": "听到鼓声，也不能断定他们在演哪一首歌。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "brain-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "先问：这里比较的是什么？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "brain-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "网络",
+    "text": "更有依据的解释，需要更多比较。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "brain-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "脑网络示意，不是真实扫描结果。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "brain-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "看脑科学标题，先找研究做了什么。",
+    "text": "看脑科学标题，先找研究做了什么。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "brain-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "颜色不等于直接读心。",
+    "text": "看脑成像，要问：做了什么任务，跟什么比较？",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "brain-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "看到科普图，别急着给自己分类。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "brain-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "比较",
+    "text": "再问，这张图和哪种条件比较？",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "brain-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "把研究方法和结论一起读。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "brain-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "更多证据，能约束更多猜想。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "brain-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "解释",
+    "text": "艺术脑网络，不是真实医学影像。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "brain-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "隐喻帮助入门，不替代脑科学。",
+    "text": "我们的新海报，要把“协作”和“证据”一起画上。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "brain-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "遇到“只用一个脑区”的说法，追问出处。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "brain-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "成像本身不能直接读出一个人的全部想法。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "brain-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "也不能给孩子划出固定的能力上限。",
+    "text": "也不能给孩子划出固定的能力上限。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "brain-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "人的学习与发展，超过一张图。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "brain-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "区域",
+    "text": "复杂的你，很难由一个按钮概括。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "brain-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你还想知道这张图怎样得到？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "brain-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "给惊艳的画面，配上完整的问题。",
+    "text": "给惊艳的画面，配上完整的问题。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "brain-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "区域、任务与比较条件，一起构成证据。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "brain-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "理解大脑，也包括理解证据的边界。",
+    "text": "理解大脑，也包括理解证据的边界。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "brain-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "对大脑保留好奇，也保留追问。",
+    "text": "对大脑保留好奇，也保留追问。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "brain-outro"
+  }
+]

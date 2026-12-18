@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "你记得很清楚，就一定没记错？",
+    "text": "你记得很清楚，就一定没记错？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "tiles-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "记忆，更像一幅待拼回的图。",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "tiles-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "活动结束，三人凭记忆画奖杯。",
+    "text": "我敢肯定，奖杯上有一颗金色星星！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "tiles-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "回忆，不只是按下播放键。",
+    "text": "回忆，不只是按下播放键。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "tiles-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "碎片",
+    "text": "1974 年，研究者改变提问的措辞。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "tiles-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "碎片",
+    "text": "参与者看过车辆事件，再回答问题。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "tiles-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "越讨论，大家的画越像。",
+    "text": "我只记得亮闪闪的，星星是后来听你说的。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "tiles-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "后来信息",
+    "text": "不同措辞，影响了部分后续报告。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "tiles-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "后来信息",
+    "text": "经历留下线索，不等于完整录像。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "tiles-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "后来听到的话，也可能成为线索。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "tiles-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "重建",
+    "text": "后来听到的话，也可能参与重建。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "tiles-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "同一件事，可以被重新组织。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "tiles-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "确信",
+    "text": "提取时的推断，填进缺少的部分。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "tiles-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "把看见的和听说的分开。",
+    "text": "先别跟着改，我们各自写下确定的部分。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "tiles-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "确信",
+    "text": "这幅拼图，是解释过程的比喻。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "tiles-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "碎片拼成故事时，也可能补入推断。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "tiles-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "要区分亲眼见到与后来听说。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "tiles-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "确信的感觉，不能代替核对。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "tiles-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "确信是一种感受，不是准确性的保证。",
+    "text": "确信是一种感受，不是准确性的保证。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "tiles-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "经历",
+    "text": "这也不意味着每段记忆都不可靠。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "tiles-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "拼图只是隐喻，不是真实脑结构。",
+    "text": "原来回忆像拼图，有些空位被猜测补上了。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "tiles-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "哪些来自经历，哪些来自转述？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "tiles-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "碎片",
+    "text": "更不能据此否定他人的重要经历。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "tiles-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "重新组织，既有用，也可能出错。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "tiles-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "核对日期、照片和当时记录。",
+    "text": "核对日期、照片和当时记录。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "tiles-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "照片提供了新的核对线索。",
+    "text": "找到现场照片了：星星在奖杯后面的海报上！",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "tiles-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "和朋友争论回忆时，先找共同记录。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "tiles-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "重建",
+    "text": "先问「你记得什么」，少放入暗示。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "tiles-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "给不同来源的线索做标记。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "tiles-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "暂时说“不确定”，也是准确的一部分。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "tiles-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "确信",
+    "text": "外部记录本身，也有视角与遗漏。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "tiles-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "保留不确定，比争赢更有用。",
+    "text": "下次有分歧，先找记录，不急着说谁撒谎。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "tiles-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "换个问题问，回忆内容也可能改变。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "tiles-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "实验中的效应不代表每段回忆都不可靠。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "tiles-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "不能凭一次记错给人贴标签。",
+    "text": "不能凭一次记错给人贴标签。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "tiles-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "允许修正，能让讨论继续。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "tiles-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "经历",
+    "text": "发现差异，先留一段核对的空间。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "tiles-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "下一次，你会怎样核对？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "tiles-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "记忆值得被听见，也值得被认真核查。",
+    "text": "记忆值得被听见，也值得被认真核查。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "tiles-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "经历、后来信息与回忆，需要分清。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "tiles-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "给过去，多一个可靠的参照。",
+    "text": "给过去，多一个可靠的参照。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "tiles-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让记忆留一点可以修正的空间。",
+    "text": "让记忆留一点可以修正的空间。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "tiles-outro"
+  }
+]

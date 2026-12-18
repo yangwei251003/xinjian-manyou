@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "这块表每次都一样准，能量赛道吗？",
+    "text": "这块表每次都一样准，能量赛道吗？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "ruler-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "一块很准的表，为什么不能量赛道？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "ruler-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "先明确工具的用途",
+    "text": "这块表每次都一样准，用它量赛道吧！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "ruler-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "稳定地回答，不代表回答对了问题。",
+    "text": "稳定地回答，不代表回答对了问题。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "ruler-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "重复测量",
+    "text": "2014 年，测验标准分别讨论信度与效度。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "ruler-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "重复测量",
+    "text": "一致性与误差，是需要检验的问题。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "ruler-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "一致性与正确解释是两回事",
+    "text": "表知道用了多久。它知道跑了多远吗？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "ruler-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "测什么",
+    "text": "分数解释和用途，也需要相应证据。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "ruler-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "测什么",
+    "text": "同一根木条，读数差很多，要查误差。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "ruler-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "重复读数很稳定，只回答了一部分问题。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "ruler-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "用来做什么",
+    "text": "读数稳定，再问测量对象与解释。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "ruler-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "要量距离，还需要关于距离的证据。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "ruler-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "误差",
+    "text": "跑得快慢不同，用时不能直接代表路长。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "ruler-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "用时不自动代表距离",
+    "text": "同样的距离，快跑和慢跑，用时会不同。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "ruler-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "误差",
+    "text": "尺与表，是区分问题的教学类比。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "ruler-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "信度与效度，关心的问题并不相同。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "ruler-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "测量要说明对象、解释与实际用途。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "ruler-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "不能用一次稳定读数证明所有用途有效。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "ruler-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "所以，一个重复标签不保证效度。",
+    "text": "所以，一个重复标签不保证效度。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "ruler-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "读数稳定",
+    "text": "换年龄、语言或用途，需要重新核对证据。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "ruler-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "读数稳定仍需用途证据",
+    "text": "原来读数很稳，也可能答错问题。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "ruler-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "先问：这里到底准备测什么？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "ruler-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "重复测量",
+    "text": "专业评估，也会结合多种信息。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "ruler-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "再检查一致性、误差与用途证据。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "ruler-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "看到测试，先找它声称测什么。",
+    "text": "看到测试，先找它声称测什么。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "ruler-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "把问题和测量方法对齐",
+    "text": "先说要量什么，再挑对工具。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "ruler-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "看到心理小测验，先找它的测量说明。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "ruler-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "用来做什么",
+    "text": "再找研究对象、评分、误差和用途说明。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "ruler-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "有没有研究支持这种解释？",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "ruler-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "同一个分数，能否用于这个决定？",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "ruler-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "误差",
+    "text": "本课没有对你实施心理量表。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "ruler-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "测试分数需要说明",
+    "text": "看到分数，我会先问它怎么来的。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "ruler-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "换到学习评价，也问同样的问题。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "ruler-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "“信度高”不保证“任何用途都有效”。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "ruler-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "测验结果也不应成为一个人的全部。",
+    "text": "测验结果也不应成为一个人的全部。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "ruler-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "工具需要证据，人需要被完整理解。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "ruler-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "读数稳定",
+    "text": "你比一个分数，更值得被完整理解。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "ruler-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "这个分数，凭什么能说明这件事？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "ruler-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "会问测量的问题，也是一种科学素养。",
+    "text": "会问测量的问题，也是一种科学素养。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "ruler-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "测什么、怎样解释、用来做什么。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "ruler-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "让每一个分数，都带着依据和边界。",
+    "text": "让每一个分数，都带着依据和边界。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "ruler-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "先看用途，再看证据。",
+    "text": "先看用途，再看证据。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "ruler-outro"
+  }
+]

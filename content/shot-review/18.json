@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "要等到撑不住，才有资格求助吗？",
+    "text": "要等到撑不住，才有资格求助吗？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "support-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "有困难时，第一句话怎么开口？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "support-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "困难开始影响日常生活。",
+    "text": "我最近总睡不好，连喜欢的活动也不想去了。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "support-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "困难值得被听见，可以从一句话开始。",
+    "text": "困难值得被听见，可以从一句话开始。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "support-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "生活影响",
+    "text": "权威资料鼓励了解合适的支持路径。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "support-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "生活影响",
+    "text": "可靠成人和专业服务，作用可能不同。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "support-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "朋友可以陪伴，不负责诊断。",
+    "text": "要不要找一位你信任的大人，一起说说最近的情况？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "support-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "可信任成人",
+    "text": "你可以问清楚安排，也可以说明顾虑。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "support-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "可信任成人",
+    "text": "先说发生什么、持续多久。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "support-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "先说明具体发生了什么。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "support-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "合适服务",
+    "text": "再说哪些生活部分被影响。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "support-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "再说它怎样影响日常生活。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "support-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "疑问",
+    "text": "把需要帮助的一步，具体指出来。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "support-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "开口的顾虑也可以说出来。",
+    "text": "我怕说不清，也怕别人觉得我太小题大做。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "support-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "疑问",
+    "text": "路径图是求助教育，不是分诊结果。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "support-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "求助可以从一位可靠成人开始。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "support-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "科普信息，不能替代个人评估。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "support-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "没有立刻找到合适帮助，也可以换条路径。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "support-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "不必等到固定天数，才说出担心。",
+    "text": "不必等到固定天数，才说出担心。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "support-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "具体困难",
+    "text": "一个人没听明白，可以再找合适的人。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "support-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "准备具体信息，降低第一步难度。",
+    "text": "先写：发生了什么、持续多久、哪些事情变难了。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "support-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "你希望对方先知道哪件事？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "support-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "生活影响",
+    "text": "有即时危险，先联系能保障安全的人。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "support-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "把困难、影响与需要连起来。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "support-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "可以说「最近睡不好，也不想参加活动」。",
+    "text": "可以说「最近睡不好，也不想参加活动」。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "support-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "必要时由合适专业人员评估。",
+    "text": "我想请老师帮我和家人一起了解，哪里能得到合适支持。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "support-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "可以先写下一小段话，再找人说。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "support-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "合适服务",
+    "text": "「我想一起了解，能得到哪些帮助」。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "support-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "选择一个相对安静合适的时间。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "support-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "一起讨论可联系的支持。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "support-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "疑问",
+    "text": "涉及健康问题，交给合适专业人员评估。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "support-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "求助不必等到某个固定期限。",
+    "text": "如果第一位大人没听明白，还可以再找另一位可靠的人。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "support-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "也可以请可信任的人陪你去。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "support-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "不同服务的范围与条件并不相同。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "support-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "不能用网上描述替自己诊断。",
+    "text": "不能用网上描述替自己诊断。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "support-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "需要帮助，不等于你不够努力。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "support-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "具体困难",
+    "text": "求助不是把自己交给一个标签。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "support-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你愿意先向谁说一句？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "support-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "你可以带着疑问，参与了解的过程。",
+    "text": "你可以带着疑问，参与了解的过程。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "support-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "表达需要，是连接资源的起点。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "support-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "第一句话，不需要等到完美。",
+    "text": "第一句话，不需要等到完美。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "support-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "第一句话，可以很短。",
+    "text": "第一句话，可以很短。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "support-outro"
+  }
+]

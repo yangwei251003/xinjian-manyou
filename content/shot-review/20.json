@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "陪朋友走一段，就要解决他的一切？",
+    "text": "陪朋友走一段，就要解决他的一切？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "people-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "陪伴，是不是一定要把问题解决？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "people-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "关心很真诚，负担也在变大。",
+    "text": "他最近很难过，我是不是应该每次都立刻出现？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "people-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "关心，也需要可持续的限度。",
+    "text": "关心，也需要可持续的限度。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "people-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "陪伴",
+    "text": "同伴支持资料强调倾听与合适帮助。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "people-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "陪伴",
+    "text": "尊重意愿，也了解何时需要更多资源。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "people-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "帮助要合适，不是越多越好。",
+    "text": "先问他想要什么，也看看你现在能做什么。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "people-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "实际帮助",
+    "text": "朋友与专业人员，承担不同角色。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "people-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "实际帮助",
+    "text": "先问对方此刻需要什么。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "people-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "先问对方此刻需要什么。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "people-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "资源",
+    "text": "再看自己实际能做哪一部分。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "people-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "再看自己能提供哪一种帮助。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "people-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "转介",
+    "text": "把支持连接成网，减少单点负担。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "people-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "提供选择，而不是替对方决定。",
+    "text": "你想我听一会儿，还是陪你去找老师？",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "people-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "转介",
+    "text": "连线是支持关系示意，不是效果预测。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "people-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "支持也可以是连接更多资源。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "people-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "这不是专业治疗的替代方法。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "people-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "一个人，不必承担全部责任。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "people-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "你不必随时在线，才算在乎。",
+    "text": "你不必随时在线，才算在乎。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "people-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "倾听",
+    "text": "也不需要许下自己无法做到的保密承诺。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "people-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "朋友不是唯一的支持来源。",
+    "text": "我想先说说，再请老师一起想办法。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "people-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "倾听、陪伴与实际帮助，有不同用途。",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "people-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "陪伴",
+    "text": "有安全风险时，及时找可靠成人。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "people-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "把需要与能力放在一起。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "people-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "可以陪着说，也可以一起找合适的人。",
+    "text": "可以陪着说，也可以一起找合适的人。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "people-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "表达限度，不承诺独自保守危险秘密。",
+    "text": "我能陪你到放学；之后我得回家，也会告诉老师你需要帮助。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "people-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "朋友遇到困难时，先询问而非包办。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "people-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "资源",
+    "text": "说清能陪多久、之后怎样联系。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "people-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "约定一个自己做得到的小帮助。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "people-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "需要时，一起联系可信任成人。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "people-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "转介",
+    "text": "让支持者，也有自己的支持。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "people-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "持续困扰需要合适支持，不靠友情治愈承诺。",
+    "text": "谢谢，不用你一个人把所有难题都解决。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "people-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "支持别人，也照顾自己的状态。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "people-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "涉及安全或持续困扰时，需要更多支持。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "people-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "不能承诺替别人保守所有危险秘密。",
+    "text": "不能承诺替别人保守所有危险秘密。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "people-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "有限的帮助，也可以具体可靠。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "people-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "倾听",
+    "text": "陪伴的价值，不只在于解决问题。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "people-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你现在能提供哪一种陪伴？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "people-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "多一条可靠连接，就多一种可能。",
+    "text": "多一条可靠连接，就多一种可能。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "people-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "让支持成为一张网，而不是一个人。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "people-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "一张网，比一根绳更宽。",
+    "text": "一张网，比一根绳更宽。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "people-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "连接起来，帮助才不必独自承担。",
+    "text": "连接起来，帮助才不必独自承担。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "people-outro"
+  }
+]

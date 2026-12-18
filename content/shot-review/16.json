@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "已经做了两小时，现在停下就亏了？",
+    "text": "已经做了两小时，现在停下就亏了？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "fork-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "已经花了这么多，就必须继续吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "fork-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "过去的投入拉住了选择。",
+    "text": "都做三天了！就算放不进展台，也得继续做完吧？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "fork-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "过去的投入，可能拉着你往前走。",
+    "text": "过去的投入，可能拉着你往前走。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "fork-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "无法收回",
+    "text": "1985 年，Arkes与Blumer研究沉没成本。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "fork-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "无法收回",
+    "text": "实验考察已投入资源对继续选择的影响。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "fork-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "把过去与未来分开。",
+    "text": "那三天已经回不来了。接下来一天，我们想得到什么？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "fork-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "未来成本",
+    "text": "群体倾向，不是每个人固定的缺点。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "fork-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "未来成本",
+    "text": "已经无法收回的时间，留在过去。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "fork-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "不可回收的投入，已经发生。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "fork-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "未来收益",
+    "text": "现在还能选择的是下一段资源。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "fork-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "未来成本与收益，仍然需要比较。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "fork-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "继续",
+    "text": "继续和改变，各有什么未来得失？",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "fork-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "找出真正可选的路径。",
+    "text": "可以缩小主楼，也可以留下零件换成街区。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "fork-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "继续",
+    "text": "把两条时间线分开，才看得更清楚。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "fork-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "问题是：接下来还有什么理由？",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "fork-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "研究采用了具体选择与情境。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "fork-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "它不意味着所有坚持都是错误。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "fork-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但沉没成本，不等于所有投入都没用。",
+    "text": "但沉没成本，不等于所有投入都没用。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "fork-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "过去投入",
+    "text": "技能、退费与承诺，可能影响未来。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "fork-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "绳结只是沉没成本的隐喻。",
+    "text": "我像被过去的时间绑住了，其实还能选下一步。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "fork-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "这笔投入，现在还能收回吗？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "fork-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "无法收回",
+    "text": "停下或坚持，都需要具体理由。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "fork-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "把过去牵挂与未来理由分开列。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "fork-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "纸城堡可缩小，也可以改成街区。",
+    "text": "纸城堡可缩小，也可以改成街区。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "fork-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "不可收回投入与可用成果不同。",
+    "text": "保留这些窗户还能省工；这部分是未来有用的资源。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "fork-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "活动不合适时，也检查退出与转换成本。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "fork-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "未来收益",
+    "text": "比较明天的用途，而不只数昨天的小时。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "fork-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "写下继续的未来收益。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "fork-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "再写下改变的现实代价。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "fork-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "继续",
+    "text": "真实选择，还要考虑安全与责任。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "fork-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "继续或停止，都要有向前看的理由。",
+    "text": "我选改成街区，因为它更适合展示，不是为了证明没白做。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "fork-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把同一方法用在另一个选择。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "fork-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "现实约束不能被一句理论抹掉。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "fork-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "也不能用标签替别人做决定。",
+    "text": "也不能用标签替别人做决定。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "fork-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "可以珍惜过去，同时调整方向。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "fork-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "过去投入",
+    "text": "承认付出，不必让它替你决定全部。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "fork-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "如果今天从零开始，你会怎样选？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "fork-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "留下经验，把方向交还给未来。",
+    "text": "留下经验，把方向交还给未来。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "fork-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "过去值得尊重，未来仍需判断。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "fork-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "下一步，仍然属于可以选择的你。",
+    "text": "下一步，仍然属于可以选择的你。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "fork-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让下一步，有一个面向未来的理由。",
+    "text": "让下一步，有一个面向未来的理由。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "fork-outro"
+  }
+]

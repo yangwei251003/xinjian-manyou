@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "2、4、6能通过，规则就是偶数？",
+    "text": "2、4、6能通过，规则就是偶数？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "rule-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "一个正确例子，能证明猜想对吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "rule-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "一个例子支持多种规则",
+    "text": "2、4、6 能过，规律肯定是偶数！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "rule-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "也可能还有一个你没想到的解释。",
+    "text": "也可能还有一个你没想到的解释。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "rule-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "偶数规则",
+    "text": "1960 年，Wason研究数字规则发现。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "rule-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "偶数规则",
+    "text": "参与者提交三元组，再依据反馈猜规则。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "rule-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "连续通过不代表排除替代解释",
+    "text": "你试的三张，又全是偶数。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "rule-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "递增规则",
+    "text": "相似正例，可能留下多个假设。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "rule-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "递增规则",
+    "text": "「全是偶数」接受2、4、6。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "rule-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "再举一组偶数，还不能区分两种解释。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "rule-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "3 5 7",
+    "text": "「依次增大」也接受同一个例子。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "rule-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "3、5、7，会给出怎样的反馈？",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "rule-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "不同预测",
+    "text": "多试一组4、6、8，还没有分清。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "rule-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "提出另一个竞争解释",
+    "text": "等等，往上数也说得通呀。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "rule-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "不同预测",
+    "text": "试3、5、7，两种猜想给出不同预测。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "rule-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "相似例子，可能同时符合不同规则。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "rule-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "Wason任务要求参与者提出例子并获得反馈。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "rule-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "不同预测，才让检验更有区分力。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "rule-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但是，正向测试不总是无效策略。",
+    "text": "但是，正向测试不总是无效策略。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "rule-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "2 4 6",
+    "text": "方法的价值，取决于环境与竞争解释。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "rule-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "选择能让预测不同的测试",
+    "text": "那就试试 3、5、7！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "rule-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "先写下自己的规则猜想。",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "rule-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "偶数规则",
+    "text": "目标是增加信息，不是永远反着想。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "rule-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "再选一个可能推翻它的例子。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "rule-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "先写「什么结果会让我改主意」。",
+    "text": "先写「什么结果会让我改主意」。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "rule-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "让反馈修改猜想",
+    "text": "通过。规则其实是三个数依次变大。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "rule-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "觉得同学不友好时，也留意相反证据。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "rule-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "3 5 7",
+    "text": "也认真检查反例的质量与来源。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "rule-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "让新例子，真的有机会改变判断。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "rule-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "反馈不符合预期时，先检查猜想。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "rule-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "不同预测",
+    "text": "游戏只是改编，不给思维能力打分。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "rule-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "给反例留下位置",
+    "text": "下次我先找一个可能让我猜错的例子。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "rule-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把同样的方法用到生活判断。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "rule-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "任务结果不能概括所有人的思考方式。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "rule-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "也不是要求你逢人就反对。",
+    "text": "也不是要求你逢人就反对。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "rule-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "修正猜想，是认真思考的一部分。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "rule-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "2 4 6",
+    "text": "愿意修改一个猜想，是思考的一部分。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "rule-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "什么例子，会让你改变主意？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "rule-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "别只给自己找掌声，也找新的线索。",
+    "text": "别只给自己找掌声，也找新的线索。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "rule-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "猜想、预测与检验，需要互相约束。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "rule-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "给猜想，留一条可以改道的路。",
+    "text": "给猜想，留一条可以改道的路。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "rule-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "给自己的答案，留一条改道。",
+    "text": "给自己的答案，留一条改道。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "rule-outro"
+  }
+]

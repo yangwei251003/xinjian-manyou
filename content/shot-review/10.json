@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "别人晒满分，你只看见自己的橡皮屑？",
+    "text": "别人晒满分，你只看见自己的橡皮屑？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "gallery-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "你看到的是别人的成果，还是全过程？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "gallery-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "成品和草稿被摆在同一把尺上。",
+    "text": "别人的画像海报，我的只有一桌橡皮屑。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "gallery-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "比较，会悄悄改变评价的参照。",
+    "text": "比较，会悄悄改变评价的参照。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "gallery-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "别人展示",
+    "text": "社会比较研究关注人怎样评价自己。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "gallery-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "别人展示",
+    "text": "参照对象与比较维度，都重要。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "gallery-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "先问比较材料是否对等。",
+    "text": "你看到的是最后一张，还是全部尝试？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "gallery-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "比较维度",
+    "text": "同样的差距，可能引出不同感受。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "gallery-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "比较维度",
+    "text": "看见别人最终作品，却没见练习过程。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "gallery-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "比较对象与维度，会改变意义。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "gallery-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "解释",
+    "text": "把自己的过程，和别人的橱窗相比较。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "gallery-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "别人展示的，常只是生活的一部分。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "gallery-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "策略",
+    "text": "信息不对称，可能放大差距的感觉。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "gallery-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "把整体评判换成具体观察。",
+    "text": "看，这里也改了好多次；我们只挑一个方法学。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "gallery-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "策略",
+    "text": "这面镜子，是比较过程的比喻。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "gallery-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "差距背后还有条件、时间与支持。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "gallery-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "实验中的比较任务有具体定义。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "gallery-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "不适感并不说明你已经失败。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "gallery-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但不能据此说所有展示都在造假。",
+    "text": "但不能据此说所有展示都在造假。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "gallery-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "自己过程",
+    "text": "换一种比较，也不保证立即舒服。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "gallery-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "山与台阶是目标变化的隐喻。",
+    "text": "“我不如别人”像一座山，“我练构图”像一级台阶。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "gallery-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "这两边，真的是同一把尺吗？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "gallery-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "别人展示",
+    "text": "感受还与目标、关系和处境相连。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "gallery-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "从排名，转向寻找可学的方法。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "gallery-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "问问那幅画，有什么方法能学？",
+    "text": "问问那幅画，有什么方法能学？",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "gallery-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "选择可行动的维度。",
+    "text": "今天先画三个不同构图，再跟昨天的自己比。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "gallery-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "同学展示获奖时，你看不到全部练习。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "gallery-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "解释",
+    "text": "再和过去的自己，比一个具体变化。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "gallery-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "挑一种能借鉴的策略。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "gallery-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "再检查它是否适合自己的条件。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "gallery-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "策略",
+    "text": "需要时先离开展示，给注意一点空间。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "gallery-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "感受可以保留，方法可以调整。",
+    "text": "还是会羡慕也没关系；比较不必决定你的价值。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "gallery-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "用今天与自己的过程作比较。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "gallery-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "不同人的比较反应存在差异。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "gallery-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "不能用一项理论解释所有自我怀疑。",
+    "text": "不能用一项理论解释所有自我怀疑。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "gallery-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "你的过程，不必长成别人的展示。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "gallery-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "自己过程",
+    "text": "别人的亮点，可以是线索。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "gallery-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "这次比较，能带来哪一步行动？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "gallery-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "你的价值，仍比一项比较更宽。",
+    "text": "你的价值，仍比一项比较更宽。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "gallery-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "把别人的亮点，还原到真实条件。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "gallery-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "把目光，带回可做的一小步。",
+    "text": "把目光，带回可做的一小步。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "gallery-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "看见别人，也别漏掉自己。",
+    "text": "看见别人，也别漏掉自己。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "gallery-outro"
+  }
+]

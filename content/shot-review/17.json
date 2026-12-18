@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "看了三遍，为什么还是想不起？",
+    "text": "看了三遍，为什么还是想不起？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "为什么看得很顺，过后却想不起来？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "closed"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "流畅阅读让人觉得熟悉。",
+    "text": "这页我读得可顺了，肯定记住了。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "book"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "熟悉的感觉，还不是提取的证据。",
+    "text": "熟悉的感觉，还不是提取的证据。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "book"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "主动提取",
+    "text": "2006 年，一项实验比较两种练习。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "主动提取",
+    "text": "大学生学习散文，再读或尝试回忆。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "experiment"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "提取从自己说出来开始。",
+    "text": "合上书试着讲：水从哪里来，怎么到叶子？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "5分钟",
+    "text": "研究把即时和延迟测验分开看。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "book"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "5分钟",
+    "text": "看着材料，答案已经摆在眼前。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "reading"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "答案移开以后，才开始从记忆里找路。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "recall"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "2天 / 1周",
+    "text": "合上材料，需要自己找到路径。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "routes"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "即时表现与长期保持，可能不是一回事。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "book"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "核对",
+    "text": "没想起的部分，暴露下一次的缺口。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "feedback"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "困难暴露了具体缺口。",
+    "text": "我记得根，可后面的路断了。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "book"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "核对",
+    "text": "随后核对反馈，修正错漏。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "memory"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "缺口需要反馈，而不是靠猜补全。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "search"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "原研究区分了不同学习方式与测验时间。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "五分钟与两天、一周，出现了关键反转。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "immediate"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "五分钟后，重复学习组更好。",
+    "text": "五分钟后，重复学习组更好。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "重复阅读",
+    "text": "两天或一周后，提取练习组更好。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "delayed"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "反馈让错误成为下一步线索。",
+    "text": "先把记得的画下，再核对遗漏，错了也不用扣分。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "book"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "把材料合上，先写出记得的。",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "card"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "主动提取",
+    "text": "当下顺利，与长期保持可能分开。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "comparison"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "比较条件不能被省略。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "conditions"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "读完一段，试着用自己的话说出来。",
+    "text": "读完一段，试着用自己的话说出来。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "间隔与变化帮助检查保持和理解。",
+    "text": "补好这段，明天我再换个例子讲一次。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "book"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "复习时，给自己一个能回答的问题。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "school"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "2天 / 1周",
+    "text": "再核对，再隔一段时间尝试。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "book"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "先尝试，再核对，再隔一段时间重试。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "reconstruct"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "请检查：哪里说对，哪里还缺？",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "check"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "核对",
+    "text": "效果取决于材料、反馈与安排。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "从记住走向应用。",
+    "text": "不只是背句子，还要能解释：少了根会怎样？",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "book"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "换成一道新题，看能否解释原理。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "transfer"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "任务、材料与反馈都会影响效果。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "book"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "这不代表重复阅读完全没有作用。",
+    "text": "这不代表重复阅读完全没有作用。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "卡住的地方，可以成为下一次的起点。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "重复阅读",
+    "text": "困难不总是失败，也可能给出线索。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你想用哪个问题检查自己？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "book"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "理解和提取，都需要练习。",
+    "text": "理解和提取，都需要练习。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "book"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "主动提取与反馈，需要一起安排。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "spaced"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "别只问眼熟吗，也问想得起吗。",
+    "text": "别只问眼熟吗，也问想得起吗。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "book"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "把“看过”，再走成一次“想起”。",
+    "text": "把“看过”，再走成一次“想起”。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "book"
+  }
+]

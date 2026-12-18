@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "「很简单呀。」为什么对方更迷茫？",
+    "text": "「很简单呀。」为什么对方更迷茫？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "你脑中的完整地图，对方未必拥有。",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "maps"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "熟练者省略了一步",
+    "text": "就按一下回家键，很简单呀。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "robot"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "你说出口的，只是脑中地图的一角。",
+    "text": "你说出口的，只是脑中地图的一角。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "robot"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "新手视角",
+    "text": "1989 年，研究者考察知识诅咒。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "新手视角",
+    "text": "实验比较信息更多与更少者。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "hidden"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "新手可见的信息更少",
+    "text": "我知道什么叫回家。机器人知道吗？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "省略步骤",
+    "text": "已知信息，可能影响对他人判断的预测。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "robot"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "省略步骤",
+    "text": "熟练者说「按回家键」。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "expert"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "一句“按一下”，省掉了哪些问题？",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "novice"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "信息差",
+    "text": "新手只看到一个圆和一个三角。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "signal"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "已有地图与新手视角，不是同一起点。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "robot"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "解释",
+    "text": "按钮顺序、灯光意义，都被省略了。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "gap"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "先把已有信息分开",
+    "text": "我们先把米粒能看到的画出来。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "robot"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "解释",
+    "text": "两人并不拥有相同的起点。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "buttons"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "六个熟悉步骤，被压成了一个词。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "compressed"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "经典研究比较不同信息条件下的判断。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "说了什么、省掉什么、能否复述，要分开看。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "incomplete"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "等等，这不表示新手不够聪明。",
+    "text": "等等，这不表示新手不够聪明。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "已有地图",
+    "text": "也不能据此认定所有专家都不会教。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "perspectives"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "背景知识浮出水面",
+    "text": "原来我把训练时的地图也带进来了。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "robot"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "把目标、按钮、信号和检查拆开。",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "新手视角",
+    "text": "信息差只是需要核对的一种解释。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "lamp"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "先说动作，再说信号，最后确认结果。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "sequence"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "先说具体动作，再给可见反馈。",
+    "text": "先说具体动作，再给可见反馈。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "给出动作和可观察反馈",
+    "text": "先按三角，再等黄灯闪一下。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "robot"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "在教新同学前，先画出他眼前的界面。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "classroom"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "信息差",
+    "text": "请对方复述，看看缺的是哪一步。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "robot"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "把隐藏步骤，重新带回说明里。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "请他讲一遍，看看还缺哪一步。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "teachback"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "解释",
+    "text": "复述检查说明，保留提问的余地。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "用复述检查说明",
+    "text": "换我讲一遍，你看我漏了什么。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "robot"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "教一道题、带一段路，也可以这样核对。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "transfer"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "信息差，只是沟通困难的一种可能。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "robot"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "它不表示所有专家都不会教。",
+    "text": "它不表示所有专家都不会教。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "新手的疑问，能够改进你的说明。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "已有地图",
+    "text": "沟通从对方能看见的地方开始。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你省略的那一步，对方知道吗？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "robot"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "少一点「怎么还不懂」，多一点具体。",
+    "text": "少一点「怎么还不懂」，多一点具体。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "robot"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "共同地图，需要双方不断核对。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "shared"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "把地图摊开，我们就有机会同行。",
+    "text": "把地图摊开，我们就有机会同行。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "robot"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "把“这很简单”，换成一个具体步骤。",
+    "text": "把“这很简单”，换成一个具体步骤。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "robot"
+  }
+]

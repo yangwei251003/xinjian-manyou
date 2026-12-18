@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "盯住圆形。你会漏掉什么？",
+    "text": "盯住圆形。你会漏掉什么？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "先给自己一个任务：只盯住圆形。",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "search"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "校园义卖会开场，小满盯着摊位上的红色徽章。",
+    "text": "找到红色徽章就能集章！我一枚也不漏。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "attention"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "先记住你刚才的任务。",
+    "text": "先记住你刚才的任务。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "attention"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "选择",
+    "text": "1999 年，研究者让人专注数传球。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "选择",
+    "text": "部分观众没有报告意外出现的角色。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "gorilla"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "收摊时，米粒举起那只绿色玩具，小满愣住了。",
+    "text": "我举了半天小恐龙，你真的没看见？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "遗漏",
+    "text": "这是不注意盲视研究的经典示范。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "attention"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "遗漏",
+    "text": "看见，是眼睛和任务一起工作的结果。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "bottleneck"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "注意力会优先处理与任务有关的信息。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "filter"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "任务",
+    "text": "目标让部分信息更容易被选中。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "priority"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "换一个观察目标，可能看见另一部分。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "attention"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "线索",
+    "text": "其他细节仍在，却可能没被报告。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "switch"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "阿澈指向红徽章，小满想起自己一直在找什么。",
+    "text": "先别怪眼睛。刚才你给自己什么任务？",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "attention"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "线索",
+    "text": "这束光，是注意选择的教学比喻。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "search2"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "被遗漏，不等于从未出现在眼前。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "report"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "原研究使用了具体的视频与计数任务。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "你注意到的，不是画面的全部。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "blindspot"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "等等，漏看不说明你不在乎。",
+    "text": "等等，漏看不说明你不在乎。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "目标",
+    "text": "一次体验也不能说明注意力好坏。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "tasks"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "这是注意的比喻，不是脑子里真的有灯。",
+    "text": "像一束光只照着徽章，旁边的就漏掉了。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "attention"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "先问：刚才我在找什么？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "eye"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "选择",
+    "text": "换任务再找，已不再是相同条件。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "layers"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "词义干扰与漏看事件，是不同的任务。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "distinction"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "朋友没发现你的新发型，也许正在赶路。",
+    "text": "朋友没发现你的新发型，也许正在赶路。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "他们换一组物品再找。第二次已经有了提示。",
+    "text": "这次换个任务：找出所有绿色的东西！",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "attention"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "课堂上，记笔记与观察也会争夺注意。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "school"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "任务",
+    "text": "先问他刚才关注什么，再补信息。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "attention"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "把观察任务拆开，再核对一次。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "goal"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "你现在能报告出什么？",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "feedback"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "线索",
+    "text": "词义干扰是另一种任务，课页可继续体验。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "放学时，小满合上书，和挥手的朋友对上目光。",
+    "text": "下次朋友叫我，我先停下手里的事，再抬头。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "attention"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "换到路口，先停下，再观察环境。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "transfer"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "一次漏看，不能测出一个人的全部能力。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "attention"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "这也不能证明所有人都会漏看。",
+    "text": "这也不能证明所有人都会漏看。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "发现遗漏以后，可以调整观察方式。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "目标",
+    "text": "愿意多看一眼，也给别人一次解释。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "下次，你会先设定哪个观察目标？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "attention"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "理解注意有限，让提醒变得具体。",
+    "text": "理解注意有限，让提醒变得具体。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "attention"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "任务、选择、遗漏，连成一条线。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "reveal"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "把光移开一点，世界就多一块。",
+    "text": "把光移开一点，世界就多一块。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "attention"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "给眼前的世界，留一次重新观察。",
+    "text": "给眼前的世界，留一次重新观察。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "attention"
+  }
+]

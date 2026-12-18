@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "冰淇淋卖多了，树荫下的人也变多。",
+    "text": "冰淇淋卖多了，树荫下的人也变多。",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "causal-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "一起变化，就一定是谁导致了谁吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "causal-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "两列记录一起变化，还没有解释原因。",
+    "text": "冰淇淋卖得越多，树荫里的人也越多，是冰淇淋把人赶过去的？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "causal-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "难道冰淇淋，把大家赶进了树荫？",
+    "text": "难道冰淇淋，把大家赶进了树荫？",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "causal-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "冰淇淋",
+    "text": "统计方法区分相关与因果。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "causal-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "冰淇淋",
+    "text": "相关描述变量怎样一起变化。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "causal-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "出现了共同影响两件事的候选因素。",
+    "text": "也许是天热，让大家既想吃冰淇淋，也想找阴凉。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "causal-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "树荫",
+    "text": "因果判断，需要更有说服力的设计。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "causal-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "树荫",
+    "text": "先画两列记录，观察共同趋势。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "causal-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "两条趋势，只说明共同变化。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "causal-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "天气",
+    "text": "一种解释，是前者影响后者。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "causal-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "方向、共同原因与其他解释仍待核对。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "causal-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "其他解释",
+    "text": "另一种解释，是第三个因素影响两者。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "causal-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "第三个变量需要测量和检查。",
+    "text": "我们把气温也记录下来，看看这个解释是否符合资料。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "causal-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "其他解释",
+    "text": "天气变热，就可能同时影响这两件事。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "causal-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "一个候选原因，需要研究检验。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "causal-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "图中没有真实测量数据。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "causal-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "箭头是猜想，不是已经证实的结论。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "causal-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但想到天气，也不等于已经证明它。",
+    "text": "但想到天气，也不等于已经证明它。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "causal-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "共同变化",
+    "text": "时间顺序、遗漏因素和反向作用都要问。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "causal-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "木偶线是共同原因的比喻。",
+    "text": "像两只木偶一起动，可能是上面同一只手在牵线。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "causal-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "还可能有哪些第三种因素？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "causal-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "冰淇淋",
+    "text": "故事中的散点，全部是教学模拟。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "causal-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "因果方向，也可能与直觉不同。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "causal-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "读新闻时，先找研究怎样比较。",
+    "text": "读新闻时，先找研究怎样比较。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "causal-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "观察资料还可能留下其他解释。",
+    "text": "这条解释有道理，但只多记一列，也不能宣布已经证明。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "causal-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "看到新闻里的相关数字，先找研究设计。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "causal-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "天气",
+    "text": "再问有没有其他解释被检验。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "causal-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "谁被比较，什么被控制？",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "causal-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "再问有没有其他解释。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "causal-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "其他解释",
+    "text": "有条件的实验与合适方法，能增加依据。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "causal-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "相关提供线索，因果还需要合适的研究设计。",
+    "text": "下次看到“有关”，先别把它读成“导致”。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "causal-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "换一组变量，仍保留同样的追问。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "causal-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "实验与观察研究能支持的结论不同。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "causal-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "没有一条口诀能替代全部研究设计。",
+    "text": "没有一条口诀能替代全部研究设计。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "causal-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "把问号留下，是认真理解的一部分。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "causal-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "共同变化",
+    "text": "会提出第三个因素，是新的起点。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "causal-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "什么证据会让你改变看法？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "causal-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "让问题继续，证据才有机会增加。",
+    "text": "让问题继续，证据才有机会增加。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "causal-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "共同变化，开启问题，而不是结束问题。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "causal-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "看到相关，先给等号留个问号。",
+    "text": "看到相关，先给等号留个问号。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "causal-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让因果，多经得起一次追问。",
+    "text": "让因果，多经得起一次追问。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "causal-outro"
+  }
+]

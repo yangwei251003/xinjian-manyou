@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "多熬一小时，就多学一小时吗？",
+    "text": "多熬一小时，就多学一小时吗？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "clock-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "学习之外，还需要给休息留位置。",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "clock-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "夜深了，桌灯还亮着。",
+    "text": "再背一小时，我就能把明天的讲解全记住。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "clock-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "你可能还在看，注意却已经吃力。",
+    "text": "你可能还在看，注意却已经吃力。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "clock-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "休息",
+    "text": "睡眠科学关注睡与醒怎样协作。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "clock-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "休息",
+    "text": "权威综述把睡眠与学习、记忆相联系。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "clock-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "困倦让练习变得吃力。",
+    "text": "咦，我刚刚已经读过这一行了吗？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "clock-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "整理",
+    "text": "夜晚不是把大脑直接关机。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "clock-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "整理",
+    "text": "学习先要接触和理解材料。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "clock-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "睡眠参与恢复与记忆相关过程。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "clock-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "线索",
+    "text": "睡眠参与之后的记忆相关过程。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "clock-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "睡一觉，不等于自动学会一切。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "clock-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "回忆",
+    "text": "白天的练习与夜间休息相互配合。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "clock-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "伙伴帮忙调整准备计划。",
+    "text": "先挑三个重点，剩下的明早核对；也要留足睡觉时间。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "clock-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "回忆",
+    "text": "这座整理车站，是教学隐喻。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "clock-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "学习材料、时间和任务也都重要。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "clock-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "研究结论依赖具体实验条件。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "clock-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "不能把一次熬夜的结果推广给所有人。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "clock-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但是，睡一觉不会自动学会新知识。",
+    "text": "但是，睡一觉不会自动学会新知识。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "clock-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "清醒学习",
+    "text": "一次第二天状态，也不能证明因果。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "clock-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "夜间整理站是机制隐喻。",
+    "text": "睡觉时，大脑并不是把电源拔掉。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "clock-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "先看自己的学习与作息安排。",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "clock-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "休息",
+    "text": "不同年龄，睡眠需要也会不同。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "clock-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "清醒时的练习，仍然不能省略。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "clock-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "复习挑重点，给休息留出时间。",
+    "text": "复习挑重点，给休息留出时间。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "clock-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "睡眠支持学习，但不能代替学习。",
+    "text": "今天到这里，明早再合上稿子讲一次。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "clock-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "考前复习，也要考虑第二天的状态。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "clock-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "线索",
+    "text": "早上再回想，核对昨天的理解。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "clock-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "留出休息，再核对记得多少。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "clock-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "醒来以后，用问题检查学习。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "clock-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "回忆",
+    "text": "持续睡眠困扰，可向可靠成人求助。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "clock-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "不做熬夜对照实验。",
+    "text": "没想起的地方我再补，不用把失误怪给一晚睡眠。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "clock-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把安排放进可持续的一周。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "clock-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "不同记忆任务的结果可能不同。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "clock-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "不要用一项研究保证个人效果。",
+    "text": "不要用一项研究保证个人效果。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "clock-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "规律安排可以从小处调整。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "clock-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "清醒学习",
+    "text": "身体需要休息，不是学习的背叛。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "clock-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你愿意先给哪一段时间留白？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "clock-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "给计划留空白，也是在照顾下一步。",
+    "text": "给计划留空白，也是在照顾下一步。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "clock-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "学习、休息、练习，需要共同安排。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "clock-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "让白天与夜晚，完成各自的工作。",
+    "text": "让白天与夜晚，完成各自的工作。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "clock-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "给努力，也给明天一点空间。",
+    "text": "给努力，也给明天一点空间。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "clock-outro"
+  }
+]

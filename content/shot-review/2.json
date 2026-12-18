@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "会折纸飞机，你敢不看图试一次？",
+    "text": "会折纸飞机，你敢不看图试一次？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "calibration-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "看懂答案时，理解可能显得毫不费力。",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "calibration-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "熟悉的图解让人很有把握。",
+    "text": "这架纸飞机我看三遍了，肯定会折！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "calibration-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "看着会，和自己做，是两件事。",
+    "text": "看着会，和自己做，是两件事。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "calibration-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "预期",
+    "text": "学习科学研究怎样监控自己的理解。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "calibration-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "预期",
+    "text": "2018 年的综合报告梳理学习证据。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "calibration-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "第一道转折就卡住了。",
+    "text": "等一下……这条边到底往哪折？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "calibration-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "尝试",
+    "text": "观察、反馈和调整，组成学习的一部分。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "calibration-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "尝试",
+    "text": "先预测哪一步自己已经掌握。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "calibration-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "移开答案，才知道自己能否独立完成。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "calibration-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "反馈",
+    "text": "合上材料，再解释或操作。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "calibration-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "预测与尝试，可以放在一起比较。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "calibration-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "缺口",
+    "text": "把实际表现，和预期放在一起看。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "calibration-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "让“我会了”变成可观察的动作。",
+    "text": "先别偷看，画出你确定的三步。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "calibration-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "缺口",
+    "text": "缺口越具体，下一步越好安排。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "calibration-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "反馈让缺口从感觉变得具体。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "calibration-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "研究中的判断，也要与实际表现比较。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "calibration-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "熟悉一道题，不等于会做一道新题。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "calibration-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "自信可能有用，却不能代替掌握证据。",
+    "text": "自信可能有用，却不能代替掌握证据。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "calibration-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "熟悉感",
+    "text": "一次答对，也不保证以后都能迁移。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "calibration-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "仪表盘是检查学习的隐喻。",
+    "text": "脑里的“熟悉灯”亮了，不代表每一步都有路。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "calibration-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "把“我不会”拆成具体哪一步。",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "calibration-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "预期",
+    "text": "难题需要理解，也需要合适反馈。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "calibration-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "预测、尝试与反馈，少一环都难校准。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "calibration-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "读完相关与因果，换个生活例子讲。",
+    "text": "读完相关与因果，换个生活例子讲。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "calibration-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "用反馈调整下一次学习。",
+    "text": "我只重看卡住的这一步，再独立折一次。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "calibration-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "复习时，先给自己一个小问题。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "calibration-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "反馈",
+    "text": "说不清的地方，回到可靠材料核对。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "calibration-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "独立讲一遍，胜过只看着点头。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "calibration-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "能说出原理，再尝试新情境。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "calibration-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "缺口",
+    "text": "把「我不行」换成具体待练的一步。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "calibration-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "一次成功不等于永远记得。",
+    "text": "这次能飞了；明天不看说明再试，才更稳。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "calibration-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把方法带到另一道题，再看结果。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "calibration-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "校准会受任务和已有知识影响。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "calibration-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "一次失败，不是能力的定论。",
+    "text": "一次失败，不是能力的定论。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "calibration-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "缺口是一条下一步的线索。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "calibration-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "熟悉感",
+    "text": "学习自己，也是在学习怎样学习。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "calibration-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你会怎样检查“我已经懂了”？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "calibration-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "允许预期被修正，才有新的方向。",
+    "text": "允许预期被修正，才有新的方向。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "calibration-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "让判断有一个可以核对的依据。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "calibration-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "让每次尝试，留下可用的反馈。",
+    "text": "让每次尝试，留下可用的反馈。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "calibration-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "把“好像会了”，变成一次真实尝试。",
+    "text": "把“好像会了”，变成一次真实尝试。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "calibration-outro"
+  }
+]

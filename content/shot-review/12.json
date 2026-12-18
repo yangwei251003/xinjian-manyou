@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "他没回复，就一定是不在乎？",
+    "text": "他没回复，就一定是不在乎？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "没有回复，是不是就是不在乎？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "message"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "只看见结果，很容易补出性格解释。",
+    "text": "又等了十分钟！他是不是根本不在乎我们的展览？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "phone"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "你看到行为，大脑开始补原因。",
+    "text": "你看到行为，大脑开始补原因。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "phone"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "个人倾向",
+    "text": "归因研究问，人怎样解释行为？",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "个人倾向",
+    "text": "我们可能先看见人，后看见背景。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "arriving"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "把猜测暂时放在猜测的位置。",
+    "text": "有可能。但我们还不知道，他路上发生了什么。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "情境背景",
+    "text": "这种倾向受任务与文化影响。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "phone"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "情境背景",
+    "text": "「迟到了」是观察。「自私」是推断。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "observation"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "一个行为，可以对应多种解释。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "person"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "未知信息",
+    "text": "把两个词分开，就多出几个问题。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "context"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "看见的行为，与未知背景要分开。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "phone"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "问一问",
+    "text": "他掌握哪些信息？遇到什么限制？",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "missing"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "新的情境信息出现了。",
+    "text": "对不起，校门临时关闭，我绕了一大圈。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "phone"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "问一问",
+    "text": "把镜头拉远，原因可能变得更多。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "fork"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "信息增加，判断也应该有机会改变。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "evidence"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "经典任务有特定角色与选择限制。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "不能据此断定所有人都忽视情境。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "weather"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但存在原因，不会抹掉你的等待。",
+    "text": "但存在原因，不会抹掉你的等待。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "看见的行为",
+    "text": "补背景和谈责任，可以同时发生。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "perspective"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "镜头拉远，原因变得更多。",
+    "text": "我只看到“迟到”，没看到路障那一段。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "phone"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "我们究竟观察到了什么？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "expand"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "个人倾向",
+    "text": "持续模式，也是一条需要更新的信息。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "contextualize"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "个人与情境解释，都要接受核对。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "说出具体影响，再问发生了什么。",
+    "text": "说出具体影响，再问发生了什么。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "理解原因与约定责任可以同时做。",
+    "text": "下次提前确认入口；遇到变化，也想办法通知一下。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "phone"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "朋友迟到时，先补一段背景。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "school"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "未知信息",
+    "text": "共同约定下一次怎样通知。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "phone"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "用问题打开信息，而不是替人定性。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "ask"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "下一次如何联系，可以共同约定。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "agree"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "问一问",
+    "text": "这是虚构情境，真实原因仍需核实。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "也要看长期表现，而非只听一个解释。",
+    "text": "先问发生了什么，再讨论怎么办，不急着给人定性。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "phone"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "再换一个误会，试试同样的方法。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "transfer"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "理解原因，不等于取消责任。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "phone"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "一次误会，也不能定义整段关系。",
+    "text": "一次误会，也不能定义整段关系。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "让解释，比标签多一点空间。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "看见的行为",
+    "text": "别用一个瞬间，定义一个人。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "如果先问一句，你会怎样开口？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "phone"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "也别让理解，变成永远委屈自己。",
+    "text": "也别让理解，变成永远委屈自己。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "phone"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "行为、背景与责任，需要一起讨论。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "window"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "留一扇窗，等新的信息进来。",
+    "text": "留一扇窗，等新的信息进来。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "phone"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "判断之前，给故事多一帧。",
+    "text": "判断之前，给故事多一帧。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "phone"
+  }
+]

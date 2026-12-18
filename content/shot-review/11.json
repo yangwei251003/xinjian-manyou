@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "出发前想确认有人在，是不够独立吗？",
+    "text": "出发前想确认有人在，是不够独立吗？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "harbor-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "为什么有了依靠，反而敢走远？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "harbor-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "期待与不安一起装进行李。",
+    "text": "我很想去科学营，可晚上想家怎么办？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "harbor-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "支持和探索，可能并不冲突。",
+    "text": "支持和探索，可能并不冲突。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "harbor-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "安全基地",
+    "text": "依恋研究关注亲近、回应与探索。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "harbor-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "安全基地",
+    "text": "安全基地，描述一种支持关系。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "harbor-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "可预期的回应提供支持。",
+    "text": "我们约好联系时间，也记下营地老师能帮你的事情。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "harbor-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "探索",
+    "text": "概念需要放回年龄与研究情境。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "harbor-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "探索",
+    "text": "像离开发射站，仍知道怎样联系。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "harbor-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "不确定时，人可能需要靠近支持。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "harbor-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "连接",
+    "text": "可靠的回应，给探索多一个参照。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "harbor-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "可靠回应，让需要被接住。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "harbor-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "需要",
+    "text": "需要时靠近，准备好时继续走。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "harbor-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "亲近与探索不是只能二选一。",
+    "text": "想找熟悉的人，不代表你不能自己探索。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "harbor-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "需要",
+    "text": "这里的信号站，是关系的教学隐喻。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "harbor-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "支持与探索，可以相互帮助。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "harbor-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "研究观察的是具体关系与情境。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "harbor-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "一个场景，不能判定完整依恋模式。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "harbor-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "但一次黏人，不能决定依恋类型。",
+    "text": "但一次黏人，不能决定依恋类型。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "harbor-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "回应",
+    "text": "一次分离，也不能评价整个家庭。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "harbor-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "补给站是安全基地的隐喻。",
+    "text": "像出发前知道补给站在哪，但你仍然自己走路。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "harbor-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "谁能在需要时给出稳定回应？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "harbor-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "安全基地",
+    "text": "现实关系会随经历与条件变化。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "harbor-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "再看：得到支持之后发生了什么？",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "harbor-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "出发前约定联系时间与可信任的人。",
+    "text": "出发前约定联系时间与可信任的人。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "harbor-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "支持来自可靠的人和具体安排。",
+    "text": "遇到问题我先找营地老师，晚上再分享今天的发现。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "harbor-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "新环境中，可以先约定怎样联系。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "harbor-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "连接",
+    "text": "遇到困难，说明自己需要哪种帮助。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "harbor-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "把求助方式说清楚。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "harbor-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "需要支持，不等于不够独立。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "harbor-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "需要",
+    "text": "支持也可以来自多个可靠关系。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "harbor-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "一次分离不能给人判定依恋类型。",
+    "text": "我今天有点想家，也真的发现了好多新东西。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "harbor-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把安全感落实到可靠的行动。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "harbor-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "婴幼儿研究不能简单套用所有关系。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "harbor-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "也不能凭网络标签判断一个人。",
+    "text": "也不能凭网络标签判断一个人。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "harbor-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "连接，可以成为继续探索的起点。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "harbor-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "回应",
+    "text": "被接住的需要，不必让你羞愧。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "harbor-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你希望怎样得到回应？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "harbor-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "有连接，也可以有自己的路。",
+    "text": "有连接，也可以有自己的路。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "harbor-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "可靠回应与探索，需要一起理解。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "harbor-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "知道灯在哪里，再往远处走。",
+    "text": "知道灯在哪里，再往远处走。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "harbor-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "有人接住你，也有人陪你出发。",
+    "text": "有人接住你，也有人陪你出发。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "harbor-outro"
+  }
+]

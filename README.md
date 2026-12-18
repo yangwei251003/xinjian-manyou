@@ -92,3 +92,7 @@ node tests/browser-v3.mjs --base http://127.0.0.1:4173/ --playwright <Playwright
 - [逐镜联络表](https://yangwei251003.github.io/xinjian-manyou/production/director-cuts/capture.html) 可跳转到源时间。采集命令仍用 `?capture=1&id=…`，不含预览界面。
 - [叙事重制版片目](https://yangwei251003.github.io/xinjian-manyou/production/narrative/films.html) 可下载分镜索引。运行 `python production/narrative/assemble-site.py --index-only` 只更新索引。完整组装另在输出目录记录渲染源版本，未校验媒体时该值为空。
 - [历史重剪版双语分镜](https://yangwei251003.github.io/xinjian-manyou/production/recut/watch.html) 在线只读讲稿。自行在本机导出对应 MP4 后，可切换讲稿或按时间码播放。旧版音乐和视频不随此入口发布。
+
+## 教学跳读与分镜
+
+films.html 可按教学目的定位现有展映版；记忆校准增加先预测后继续的停顿。叙事版生成器在独立图库读取自身时间码。src/shots.html 从 production/recut/review.py 导出的 28 章独立脚本按需读取，不分发重剪音视频。

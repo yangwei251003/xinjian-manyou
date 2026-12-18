@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "你给了好多建议，朋友却安静了？",
+    "text": "你给了好多建议，朋友却安静了？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "dialogue-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "你在等他说完，还是已经准备好答案？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "结果出来后，他把模型收进盒子。",
+    "text": "我准备了那么久，还是没选上。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "dialogue-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "也许办法先到了，理解还没到。",
+    "text": "也许办法先到了，理解还没到。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "复述",
+    "text": "2014 年，一项研究比较初次互动中的回应。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "dialogue-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "复述",
+    "text": "主动倾听，是其中被考察的方式。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "dialogue-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "办法很多，回应却越来越少。",
+    "text": "那你就每天多练，再换材料，还可以……",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "dialogue-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "核对",
+    "text": "研究场景有限，不能保证所有关系改善。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "核对",
+    "text": "先把注意放在对方说的经历。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "dialogue-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "复述，是在核对自己的理解。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "感受",
+    "text": "用不确定的语气，试着复述。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "dialogue-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "对方有机会补充，也有机会修正。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "dialogue-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "需要",
+    "text": "「你很失落，对吗？」给纠正留位置。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "dialogue-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "把“修好问题”的冲动暂停。",
+    "text": "等等，先听他说完。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "需要",
+    "text": "核对之后，再问需要什么帮助。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "dialogue-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "先理解，再商量下一步。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "这里是沟通练习，不是治疗方法。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "dialogue-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "听到一句话，不等于知道全部需要。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "dialogue-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "理解感受，不等于赞同所有判断。",
+    "text": "理解感受，不等于赞同所有判断。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "dialogue-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "听见",
+    "text": "也不意味着你必须承接全部问题。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "复述理解，留出修正空间。",
+    "text": "你很在意这次机会，没选上特别失落，对吗？",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "dialogue-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "哪些是对方说的，哪些是自己的推断？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "复述",
+    "text": "遇到危险，安全与合适支持优先。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "dialogue-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "给修正与停顿留一点空间。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "dialogue-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "可以问「想说一会儿，还是一起想办法？」",
+    "text": "可以问「想说一会儿，还是一起想办法？」",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "dialogue-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "由对方说明当下需要。",
+    "text": "对。我现在想先说一会儿，晚点再想怎么改。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "朋友说难受时，先别急着给结论。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "dialogue-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "感受",
+    "text": "如果对方不想谈，也尊重这个选择。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "试着问：我理解得对吗？",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "dialogue-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "再问：你现在希望怎样被帮助？",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "dialogue-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "需要",
+    "text": "倾听需要练习，也需要彼此的边界。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "dialogue-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "理解不等于同意所有判断。",
+    "text": "好，我听着。需要一起想办法时，你告诉我。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把同样的方法用于一次分歧。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "dialogue-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "任何话术都不能保证沟通成功。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "安全和边界同样需要考虑。",
+    "text": "安全和边界同样需要考虑。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "dialogue-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "听懂可以是一段共同完成的过程。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "dialogue-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "听见",
+    "text": "有时，最有用的是少抢一句。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "dialogue-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "下一句，你想先确认什么？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "让对方有机会，把自己的故事说完整。",
+    "text": "让对方有机会，把自己的故事说完整。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "dialogue-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "听见、复述与询问，连成一条路。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "dialogue-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "把下一句话，留给正在说的人。",
+    "text": "把下一句话，留给正在说的人。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "dialogue-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让一句话，有地方被接住。",
+    "text": "让一句话，有地方被接住。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "dialogue-outro"
+  }
+]

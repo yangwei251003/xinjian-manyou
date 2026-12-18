@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "今天太糟了，日记只能画个句号？",
+    "text": "今天太糟了，日记只能画个句号？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "journal-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "困难还在，也能看见一点支持吗？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "journal-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "真实困难留在记录中",
+    "text": "今天太糟了，日记只想写一个句号。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "journal-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "难过可以保留，支持也可以被记住。",
+    "text": "难过可以保留，支持也可以被记住。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "journal-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "具体支持",
+    "text": "2003 年，研究者比较不同记录活动。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "journal-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "具体支持",
+    "text": "感恩、烦恼或普通事件，放进不同条件。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "journal-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "保留感受和选择",
+    "text": "今天难过，可以照实写。",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "journal-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "记录",
+    "text": "研究考察多项情感与福祉结果。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "journal-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "记录",
+    "text": "先如实写下，发生了什么。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "journal-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "支持不必宏大，也可以非常具体。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "journal-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "感受",
+    "text": "再看有没有一件具体帮到你的事。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "journal-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "困难与被帮助的经历，可以同页出现。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "journal-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "选择",
+    "text": "可能是一把伞，也可能是安静陪伴。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "journal-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "留意具体发生的支持",
+    "text": "要是想写，也可以记下一件真的帮到你的事。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "journal-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "选择",
+    "text": "困难和支持，可以写在同一页。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "journal-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "记录，是留意，不是强迫自己快乐。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "journal-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "原研究比较了不同记录条件。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "journal-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "群体平均变化，不是对个人的保证。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "journal-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "研究中的部分改善，不保证每个人有效。",
+    "text": "研究中的部分改善，不保证每个人有效。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "journal-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "困难",
+    "text": "也不能要求你感谢伤害自己的人。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "journal-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "两种感受可以并存",
+    "text": "原来我记得烦，也记得有人陪我走。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "journal-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "今天，谁做了一件对你有帮助的事？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "journal-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "具体支持",
+    "text": "感恩记录，不是治疗的替代。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "journal-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "也诚实写下仍然没有解决的困难。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "journal-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "愿意的话，写谁做了什么、怎样帮到你。",
+    "text": "愿意的话，写谁做了什么、怎样帮到你。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "journal-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "记录支持也保留困难",
+    "text": "我想写下那把伞，也写下还没解决的事。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "journal-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "校园日记，可以先从一件小事开始。",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "journal-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "感受",
+    "text": "仍未解决的问题，也照实写下来。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "journal-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "写下发生了什么，而不只写“要感恩”。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "journal-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "观察这种记录是否适合自己。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "journal-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "选择",
+    "text": "感觉勉强或无帮助，可以调整或停下。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "journal-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "选择合适的陪伴",
+    "text": "今天还是很难。谢谢你，刚好在。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "journal-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "如果不适合，可以调整或暂停。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "journal-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "证据不能支持用日记替代需要的帮助。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "journal-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "也不能要求困扰中的人立刻积极。",
+    "text": "也不能要求困扰中的人立刻积极。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "journal-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "看见支持，不等于否认艰难。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "journal-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "困难",
+    "text": "今天仍然很难，不必假装已经变晴。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "journal-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "今天，有哪一件支持值得被记住？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "journal-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "只是那把伞，也曾真实地出现。",
+    "text": "只是那把伞，也曾真实地出现。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "journal-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "留意支持，也保留真实的感受。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "journal-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "谢谢你，刚好在。",
+    "text": "谢谢你，刚好在。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "journal-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "让这一页，容得下完整的一天。",
+    "text": "让这一页，容得下完整的一天。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "journal-outro"
+  }
+]

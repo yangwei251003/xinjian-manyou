@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>分镜对读 · 心间漫游</title>
+<style>body{font:17px/1.7 system-ui;color:#243e42;background:#f6f5ee;max-width:940px;margin:auto;padding:20px}a{color:#0e5653}select,input{font:inherit;max-width:100%;padding:10px;box-sizing:border-box}article{display:grid;grid-template-columns:2fr 3fr;gap:12px;border-top:1px solid #9caeaa;padding:20px 0}small{color:#435958}article p{margin:0;background:white;padding:16px;border-left:3px solid #28866d}@media(max-width:550px){article{grid-template-columns:1fr}}</style>
+<a href="../films.html">返回短片展映</a><h1>分镜与字幕对读</h1><p>音乐重剪版制作脚本 · 仅载入当前章的文字分镜，时间码与展映版不同。未包含配乐或重剪成片。</p>
+<label>章节 <select></select></label> <label>本章检索 <input type="search"></label><p role="status"></p><main></main>
+<script type="module">
+const choice=document.querySelector('select'),query=document.querySelector('input'),status=document.querySelector('[role=status]'),main=document.querySelector('main')
+let shots=[],version=0
+function draw(){
+ main.replaceChildren()
+ shots.forEach((s,i)=>{
+  if(!(s.text+s.heading+s.action+String(i+1)).includes(query.value.trim()))return
+  const row=document.createElement('article'),left=document.createElement('div'),hint=document.createElement('small'),right=document.createElement('p')
+  left.textContent=(i+1)+'　'+s.heading
+  hint.textContent=s.start.toFixed(1)+'–'+s.end.toFixed(1)+' s · '+s.action+' / '+s.transition
+  left.append(document.createElement('br'),hint)
+  right.textContent=s.text;row.append(left,right);main.append(row)
+ })
+ status.textContent='匹配 '+main.children.length+' / '+shots.length+' 镜'
+}
+async function load(id){
+ const r=await fetch('../content/shot-review/'+id+'.json')
+ if(!r.ok)throw Error()
+ return r.json()
+}
+async function refresh(){
+ const ticket=++version
+ status.textContent='读取分镜中…';main.replaceChildren();shots=[];query.value='';query.disabled=true
+ try{const items=await load(choice.value);if(ticket!==version)return;shots=items;query.disabled=false;draw()}
+ catch{if(ticket===version)status.textContent='读取失败，请重新选择章节。'}
+}
+try{
+ const titles=await load('list')
+ titles.forEach((name,i)=>choice.add(new Option((i+1)+' · '+name,i)))
+ choice.onchange=refresh;query.oninput=draw;refresh()
+}catch{status.textContent='无法读取目录，请通过网站或本机 HTTP 服务访问。'}
+</script></html>

@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0,
+    "end": 3.7,
+    "heading": "问了二十个人，就知道全校想什么？",
+    "text": "问了二十个人，就知道全校想什么？",
+    "kind": "hook",
+    "transition": "CircleOpen",
+    "action": "sample-hook"
+  },
+  {
+    "start": 3.7,
+    "end": 6.9,
+    "heading": "从一个问题开始",
+    "text": "如果只问到了这一边呢？",
+    "kind": "aperture",
+    "transition": "DirectionalWipe",
+    "action": "sample-aperture"
+  },
+  {
+    "start": 6.9,
+    "end": 10.083333333333334,
+    "heading": "调查发生在篮球场边。",
+    "text": "我问了二十个人，大家几乎都想办篮球赛！",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "sample-comic"
+  },
+  {
+    "start": 10.083333333333334,
+    "end": 13.266666666666667,
+    "heading": "先看你站在谁面前发问。",
+    "text": "先看你站在谁面前发问。",
+    "kind": "kinetic",
+    "transition": "DirectionalWipe",
+    "action": "sample-kinetic"
+  },
+  {
+    "start": 13.266666666666667,
+    "end": 16.466666666666665,
+    "heading": "抽样入口",
+    "text": "抽样方法关注总体、选入机会与回应。",
+    "kind": "archive",
+    "transition": "CircleOpen",
+    "action": "sample-archive"
+  },
+  {
+    "start": 16.466666666666665,
+    "end": 19.616666666666667,
+    "heading": "抽样入口",
+    "text": "想了解全校，目标人群是全校学生。",
+    "kind": "object",
+    "transition": "CrossZoom",
+    "action": "sample-object"
+  },
+  {
+    "start": 19.616666666666667,
+    "end": 22.833333333333332,
+    "heading": "人数之外，还要看谁被包括。",
+    "text": "在图书角、画室和没来操场的人呢？",
+    "kind": "comic",
+    "transition": "CircleOpen",
+    "action": "sample-comic"
+  },
+  {
+    "start": 22.833333333333332,
+    "end": 26.0,
+    "heading": "覆盖",
+    "text": "实际听到的声音，可能只是其中一部分。",
+    "kind": "field",
+    "transition": "DirectionalWipe",
+    "action": "sample-field"
+  },
+  {
+    "start": 26.0,
+    "end": 29.216666666666665,
+    "heading": "覆盖",
+    "text": "站在篮球场旁，容易听到篮球爱好者。",
+    "kind": "tunnel",
+    "transition": "Doorway",
+    "action": "sample-tunnel"
+  },
+  {
+    "start": 29.216666666666665,
+    "end": 32.416666666666664,
+    "heading": "原理怎样发生",
+    "text": "抽样入口，决定谁更容易被看见。",
+    "kind": "gate",
+    "transition": "DirectionalWipe",
+    "action": "sample-gate"
+  },
+  {
+    "start": 32.416666666666664,
+    "end": 35.56666666666667,
+    "heading": "回应",
+    "text": "入口改变，样本组成可能跟着改变。",
+    "kind": "relay",
+    "transition": "CircleOpen",
+    "action": "sample-relay"
+  },
+  {
+    "start": 35.56666666666667,
+    "end": 38.78333333333333,
+    "heading": "原理怎样发生",
+    "text": "被邀请，不等于一定会回应。",
+    "kind": "contrast",
+    "transition": "CrossZoom",
+    "action": "sample-contrast"
+  },
+  {
+    "start": 38.78333333333333,
+    "end": 41.93333333333333,
+    "heading": "遗漏",
+    "text": "更广的班级与年级，减少某些遗漏。",
+    "kind": "scale",
+    "transition": "CircleOpen",
+    "action": "sample-scale"
+  },
+  {
+    "start": 41.93333333333333,
+    "end": 45.13333333333333,
+    "heading": "样本框的隐喻，不是真实调查数据。",
+    "text": "像只从一盘橘子里抓一把，不能说水果篮全是橘子。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "sample-comic"
+  },
+  {
+    "start": 45.13333333333333,
+    "end": 48.31666666666667,
+    "heading": "遗漏",
+    "text": "仍要核对谁有机会、谁真的回应。",
+    "kind": "paths",
+    "transition": "Doorway",
+    "action": "sample-paths"
+  },
+  {
+    "start": 48.31666666666667,
+    "end": 51.53333333333333,
+    "heading": "换个视角看",
+    "text": "漏掉的人，也可能有不同经历。",
+    "kind": "stream",
+    "transition": "DirectionalWipe",
+    "action": "sample-stream"
+  },
+  {
+    "start": 51.53333333333333,
+    "end": 54.7,
+    "heading": "换个视角看",
+    "text": "解释结果，要保留样本的实际范围。",
+    "kind": "evidence",
+    "transition": "CircleOpen",
+    "action": "sample-evidence"
+  },
+  {
+    "start": 54.7,
+    "end": 57.916666666666664,
+    "heading": "换个视角看",
+    "text": "人数多，也不自动代表全体。",
+    "kind": "compare",
+    "transition": "CrossZoom",
+    "action": "sample-compare"
+  },
+  {
+    "start": 57.916666666666664,
+    "end": 61.18333333333333,
+    "heading": "人数增加，不自动消除选择偏差。",
+    "text": "人数增加，不自动消除选择偏差。",
+    "kind": "impact",
+    "transition": "CircleOpen",
+    "action": "sample-impact"
+  },
+  {
+    "start": 61.18333333333333,
+    "end": 64.26666666666667,
+    "heading": "目标总体",
+    "text": "随机抽样，也不同于随机分配条件。",
+    "kind": "timeline",
+    "transition": "DirectionalWipe",
+    "action": "sample-timeline"
+  },
+  {
+    "start": 64.26666666666667,
+    "end": 67.45,
+    "heading": "先定义目标人群。",
+    "text": "我们想知道全班意见，就该让每个人有机会回应。",
+    "kind": "comic",
+    "transition": "Doorway",
+    "action": "sample-comic"
+  },
+  {
+    "start": 67.45,
+    "end": 70.68333333333334,
+    "heading": "回到生活",
+    "text": "你最初想了解的是哪一群人？",
+    "kind": "explode",
+    "transition": "DirectionalWipe",
+    "action": "sample-explode"
+  },
+  {
+    "start": 70.68333333333334,
+    "end": 73.81666666666666,
+    "heading": "抽样入口",
+    "text": "这里的人数与投票，是虚构教学示意。",
+    "kind": "focus",
+    "transition": "CircleOpen",
+    "action": "sample-focus"
+  },
+  {
+    "start": 73.81666666666666,
+    "end": 76.95,
+    "heading": "回到生活",
+    "text": "检查邀请、覆盖与回应三个环节。",
+    "kind": "causal",
+    "transition": "CrossZoom",
+    "action": "sample-causal"
+  },
+  {
+    "start": 76.95,
+    "end": 80.18333333333334,
+    "heading": "看到「大家都认为」，先问大家是谁。",
+    "text": "看到「大家都认为」，先问大家是谁。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "sample-kinetic"
+  },
+  {
+    "start": 80.18333333333334,
+    "end": 83.48333333333333,
+    "heading": "有机会被问，与实际回答不是一回事。",
+    "text": "没交回来的票也要记着，不能当作同意。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "sample-comic"
+  },
+  {
+    "start": 83.48333333333333,
+    "end": 86.61666666666666,
+    "heading": "回到生活",
+    "text": "只在一个群里发问卷，会漏掉谁？",
+    "kind": "context",
+    "transition": "Doorway",
+    "action": "sample-context"
+  },
+  {
+    "start": 86.61666666666666,
+    "end": 89.86666666666666,
+    "heading": "回应",
+    "text": "同时看招募方式与未回应的人。",
+    "kind": "steps",
+    "transition": "DirectionalWipe",
+    "action": "sample-steps"
+  },
+  {
+    "start": 89.86666666666666,
+    "end": 93.06666666666666,
+    "heading": "保留证据边界",
+    "text": "换一个入口，可能出现不同回答。",
+    "kind": "assemble",
+    "transition": "CircleOpen",
+    "action": "sample-assemble"
+  },
+  {
+    "start": 93.06666666666666,
+    "end": 96.21666666666667,
+    "heading": "保留证据边界",
+    "text": "记录没有覆盖到的部分。",
+    "kind": "interact",
+    "transition": "CrossZoom",
+    "action": "sample-interact"
+  },
+  {
+    "start": 96.21666666666667,
+    "end": 99.33333333333333,
+    "heading": "遗漏",
+    "text": "真实调查还要尊重隐私与同意。",
+    "kind": "equation",
+    "transition": "CircleOpen",
+    "action": "sample-equation"
+  },
+  {
+    "start": 99.33333333333333,
+    "end": 102.51666666666667,
+    "heading": "样本多不保证没有偏差。",
+    "text": "现在报告里要写清问了谁、怎么问，还有谁没回答。",
+    "kind": "comic",
+    "transition": "DirectionalWipe",
+    "action": "sample-comic"
+  },
+  {
+    "start": 102.51666666666667,
+    "end": 105.76666666666667,
+    "heading": "保留证据边界",
+    "text": "把结论写成样本实际能支持的程度。",
+    "kind": "bridge",
+    "transition": "Doorway",
+    "action": "sample-bridge"
+  },
+  {
+    "start": 105.76666666666667,
+    "end": 108.95,
+    "heading": "保留证据边界",
+    "text": "这里的人群位置只是抽样示意。",
+    "kind": "limits",
+    "transition": "DirectionalWipe",
+    "action": "sample-limits"
+  },
+  {
+    "start": 108.95,
+    "end": 112.18333333333334,
+    "heading": "不能从局部比例直接推断整个学校。",
+    "text": "不能从局部比例直接推断整个学校。",
+    "kind": "kinetic",
+    "transition": "CircleOpen",
+    "action": "sample-kinetic"
+  },
+  {
+    "start": 112.18333333333334,
+    "end": 115.38333333333334,
+    "heading": "带着问题继续",
+    "text": "把看不见的人，也放进问题里。",
+    "kind": "identity",
+    "transition": "CrossZoom",
+    "action": "sample-identity"
+  },
+  {
+    "start": 115.38333333333334,
+    "end": 118.51666666666667,
+    "heading": "目标总体",
+    "text": "数字需要分母，声音需要来处。",
+    "kind": "action",
+    "transition": "CircleOpen",
+    "action": "sample-action"
+  },
+  {
+    "start": 118.51666666666667,
+    "end": 121.71666666666667,
+    "heading": "带着问题继续",
+    "text": "你还会去哪里寻找回答？",
+    "kind": "question",
+    "transition": "DirectionalWipe",
+    "action": "sample-question"
+  },
+  {
+    "start": 121.71666666666667,
+    "end": 124.9,
+    "heading": "让没被听见的人，也有出现的机会。",
+    "text": "让没被听见的人，也有出现的机会。",
+    "kind": "closing",
+    "transition": "Doorway",
+    "action": "sample-closing"
+  },
+  {
+    "start": 124.9,
+    "end": 128.01666666666668,
+    "heading": "带着问题继续",
+    "text": "总体、抽样与回应，需要一起交代。",
+    "kind": "constellation",
+    "transition": "DirectionalWipe",
+    "action": "sample-constellation"
+  },
+  {
+    "start": 128.01666666666668,
+    "end": 131.26666666666668,
+    "heading": "先问谁，再问多少。",
+    "text": "先问谁，再问多少。",
+    "kind": "credits",
+    "transition": "CircleOpen",
+    "action": "sample-credits"
+  },
+  {
+    "start": 131.26666666666668,
+    "end": 135.18934240362813,
+    "heading": "一张问卷之外，还有没听见的声音。",
+    "text": "一张问卷之外，还有没听见的声音。",
+    "kind": "outro",
+    "transition": "CrossZoom",
+    "action": "sample-outro"
+  }
+]
